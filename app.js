@@ -58359,7 +58359,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Pickpocket",
         Amount: 1,
-        AchievementDescription: "Complete 'Pickpocket' 1 time",
+        AchievementDescription: "完成“扒手”1次",
         Picture: "resources/images/mission_pickpocket.png",
         PictureUncompleted: "resources/images/mission_busy_pickpocket.png",
         Completed: false,
@@ -58371,7 +58371,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Pickpocket",
         Amount: 25,
-        AchievementDescription: "Complete 'Pickpocket' 25 times",
+        AchievementDescription: "完成“扒手”25次",
         Picture: "resources/images/mission_pickpocket.png",
         PictureUncompleted: "resources/images/mission_busy_pickpocket.png",
         Completed: false,
@@ -58383,7 +58383,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Pickpocket",
         Amount: 100,
-        AchievementDescription: "Complete 'Pickpocket' 100 times",
+        AchievementDescription: "完成“扒手”100次",
         Picture: "resources/images/mission_pickpocket.png",
         PictureUncompleted: "resources/images/mission_busy_pickpocket.png",
         Completed: false,
@@ -58395,7 +58395,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Steal car",
         Amount: 1,
-        AchievementDescription: "Complete 'Steal car' 1 time",
+        AchievementDescription: "完成“偷车”1次",
         Picture: "resources/images/mission_stealCar.png",
         PictureUncompleted: "resources/images/mission_busy_stealCar.png",
         Completed: false,
@@ -58407,7 +58407,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Steal car",
         Amount: 25,
-        AchievementDescription: "Complete 'Steal car' 25 times",
+        AchievementDescription: "完成“偷车”25次",
         Picture: "resources/images/mission_stealCar.png",
         PictureUncompleted: "resources/images/mission_busy_stealCar.png",
         Completed: false,
@@ -58419,7 +58419,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Steal car",
         Amount: 100,
-        AchievementDescription: "Complete 'Steal car' 100 times",
+        AchievementDescription: "完成“偷车”100次",
         Picture: "resources/images/mission_stealCar.png",
         PictureUncompleted: "resources/images/mission_busy_stealCar.png",
         Completed: false,
@@ -58431,7 +58431,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Sell drugs on the street",
         Amount: 1,
-        AchievementDescription: "Complete 'Sell drugs on the street' 1 time",
+        AchievementDescription: "完成“在街上卖毒品”1次",
         Picture: "resources/images/mission_sellDrugsOnTheStreet.png",
         PictureUncompleted: "resources/images/mission_busy_sellDrugsOnTheStreet.png",
         Completed: false,
@@ -58443,7 +58443,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Sell drugs on the street",
         Amount: 25,
-        AchievementDescription: "Complete 'Sell drugs on the street' 25 times",
+        AchievementDescription: "完成“在街上卖毒品”25次",
         Picture: "resources/images/mission_sellDrugsOnTheStreet.png",
         PictureUncompleted: "resources/images/mission_busy_sellDrugsOnTheStreet.png",
         Completed: false,
@@ -58455,7 +58455,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Sell drugs on the street",
         Amount: 100,
-        AchievementDescription: "Complete 'Sell drugs on the street' 100 times",
+        AchievementDescription: "完成“在街上卖毒品”100次",
         Picture: "resources/images/mission_sellDrugsOnTheStreet.png",
         PictureUncompleted: "resources/images/mission_busy_sellDrugsOnTheStreet.png",
         Completed: false,
@@ -58467,7 +58467,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Extortion",
         Amount: 1,
-        AchievementDescription: "Complete 'Extortion' 1 time",
+        AchievementDescription: "完成“勒索”1次",
         Picture: "resources/images/mission_extortion.png",
         PictureUncompleted: "resources/images/mission_busy_extortion.png",
         Completed: false,
@@ -58479,7 +58479,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Extortion",
         Amount: 25,
-        AchievementDescription: "Complete 'Extortion' 25 times",
+        AchievementDescription: "完成“勒索”25次",
         Picture: "resources/images/mission_extortion.png",
         PictureUncompleted: "resources/images/mission_busy_extortion.png",
         Completed: false,
@@ -58491,7 +58491,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Extortion",
         Amount: 100,
-        AchievementDescription: "Complete 'Extortion' 100 times",
+        AchievementDescription: "完成“勒索”100次",
         Picture: "resources/images/mission_extortion.png",
         PictureUncompleted: "resources/images/mission_busy_extortion.png",
         Completed: false,
@@ -58503,7 +58503,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Get info from corrupt cop",
         Amount: 1,
-        AchievementDescription: "Complete 'Get info from corrupt cop' 1 time",
+        AchievementDescription: "完成“从腐败警察获取信息”1次",
         Picture: "resources/images/mission_getInformationFromCorruptCop.png",
         PictureUncompleted: "resources/images/mission_busy_getInformationFromCorruptCop.png",
         Completed: false,
@@ -58515,7 +58515,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Get info from corrupt cop",
         Amount: 25,
-        AchievementDescription: "Complete 'Get info from corrupt cop' 25 times",
+        AchievementDescription: "完成“从腐败警察获取信息”25次",
         Picture: "resources/images/mission_getInformationFromCorruptCop.png",
         PictureUncompleted: "resources/images/mission_busy_getInformationFromCorruptCop.png",
         Completed: false,
@@ -58527,7 +58527,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Get info from corrupt cop",
         Amount: 100,
-        AchievementDescription: "Complete 'Get info from corrupt cop' 100 times",
+        AchievementDescription: "完成“从腐败警察获取信息”100次",
         Picture: "resources/images/mission_getInformationFromCorruptCop.png",
         PictureUncompleted: "resources/images/mission_busy_getInformationFromCorruptCop.png",
         Completed: false,
@@ -58539,7 +58539,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Beat up member of rival gang",
         Amount: 1,
-        AchievementDescription: "Complete 'Beat up member of rival gang' 1 time",
+        AchievementDescription: "完成“殴打对手帮派成员”1次",
         Picture: "resources/images/mission_beatUpMemberOfRivalGang.png",
         PictureUncompleted: "resources/images/mission_busy_beatUpMemberOfRivalGang.png",
         Completed: false,
@@ -58551,7 +58551,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Beat up member of rival gang",
         Amount: 25,
-        AchievementDescription: "Complete 'Beat up member of rival gang' 25 times",
+        AchievementDescription: "完成“殴打对手帮派成员”25次",
         Picture: "resources/images/mission_beatUpMemberOfRivalGang.png",
         PictureUncompleted: "resources/images/mission_busy_beatUpMemberOfRivalGang.png",
         Completed: false,
@@ -58563,7 +58563,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Beat up member of rival gang",
         Amount: 100,
-        AchievementDescription: "Complete 'Beat up member of rival gang' 100 times",
+        AchievementDescription: "完成“殴打对手帮派成员”100次",
         Picture: "resources/images/mission_beatUpMemberOfRivalGang.png",
         PictureUncompleted: "resources/images/mission_busy_beatUpMemberOfRivalGang.png",
         Completed: false,
@@ -58575,7 +58575,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Blackmail",
         Amount: 1,
-        AchievementDescription: "Complete 'Blackmail' 1 time",
+        AchievementDescription: "完成“敲诈” 1次",
         Picture: "resources/images/mission_blackmail.png",
         PictureUncompleted: "resources/images/mission_busy_blackmail.png",
         Completed: false,
@@ -58587,7 +58587,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Blackmail",
         Amount: 25,
-        AchievementDescription: "Complete 'Blackmail' 25 times",
+        AchievementDescription: "完成“敲诈” 25次",
         Picture: "resources/images/mission_blackmail.png",
         PictureUncompleted: "resources/images/mission_busy_blackmail.png",
         Completed: false,
@@ -58599,7 +58599,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Blackmail",
         Amount: 100,
-        AchievementDescription: "Complete 'Blackmail' 100 times",
+        AchievementDescription: "完成“敲诈” 100次",
         Picture: "resources/images/mission_blackmail.png",
         PictureUncompleted: "resources/images/mission_busy_blackmail.png",
         Completed: false,
@@ -58611,7 +58611,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Burglary",
         Amount: 1,
-        AchievementDescription: "Complete 'Burglary' 1 time",
+        AchievementDescription: "完成“盗窃”1次",
         Picture: "resources/images/mission_burglary.png",
         PictureUncompleted: "resources/images/mission_busy_burglary.png",
         Completed: false,
@@ -58623,7 +58623,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Burglary",
         Amount: 25,
-        AchievementDescription: "Complete 'Burglary' 25 times",
+        AchievementDescription: "完成“盗窃”25次",
         Picture: "resources/images/mission_burglary.png",
         PictureUncompleted: "resources/images/mission_busy_burglary.png",
         Completed: false,
@@ -58635,7 +58635,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Burglary",
         Amount: 100,
-        AchievementDescription: "Complete 'Burglary' 100 times",
+        AchievementDescription: "完成“盗窃”100次",
         Picture: "resources/images/mission_burglary.png",
         PictureUncompleted: "resources/images/mission_busy_burglary.png",
         Completed: false,
@@ -58647,7 +58647,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Illegal gambling",
         Amount: 1,
-        AchievementDescription: "Complete 'Illegal gambling' 1 time",
+        AchievementDescription: "完成“非法赌博”1次",
         Picture: "resources/images/mission_illegalGambling.png",
         PictureUncompleted: "resources/images/mission_busy_illegalGambling.png",
         Completed: false,
@@ -58659,7 +58659,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Illegal gambling",
         Amount: 25,
-        AchievementDescription: "Complete 'Illegal gambling' 25 times",
+        AchievementDescription: "完成“非法赌博”25次",
         Picture: "resources/images/mission_illegalGambling.png",
         PictureUncompleted: "resources/images/mission_busy_illegalGambling.png",
         Completed: false,
@@ -58671,7 +58671,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Illegal gambling",
         Amount: 100,
-        AchievementDescription: "Complete 'Illegal gambling' 100 times",
+        AchievementDescription: "完成“非法赌博”100次",
         Picture: "resources/images/mission_illegalGambling.png",
         PictureUncompleted: "resources/images/mission_busy_illegalGambling.png",
         Completed: false,
@@ -58827,7 +58827,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Kill member of rival gang",
         Amount: 1,
-        AchievementDescription: "Complete 'Kill member of rival gang' 1 time",
+        AchievementDescription: "完成“杀死对手帮会成员”1次",
         Picture: "resources/images/mission_killMemberOfRivalGang.png",
         PictureUncompleted: "resources/images/mission_busy_killMemberOfRivalGang.png",
         Completed: false,
@@ -58839,7 +58839,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Kill member of rival gang",
         Amount: 25,
-        AchievementDescription: "Complete 'Kill member of rival gang' 25 times",
+        AchievementDescription: "完成“杀死对手帮会成员”25次",
         Picture: "resources/images/mission_killMemberOfRivalGang.png",
         PictureUncompleted: "resources/images/mission_busy_killMemberOfRivalGang.png",
         Completed: false,
@@ -58851,7 +58851,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Kill member of rival gang",
         Amount: 100,
-        AchievementDescription: "Complete 'Kill member of rival gang' 100 times",
+        AchievementDescription: "完成“杀死对手帮会成员”100次",
         Picture: "resources/images/mission_killMemberOfRivalGang.png",
         PictureUncompleted: "resources/images/mission_busy_killMemberOfRivalGang.png",
         Completed: false,
@@ -58863,7 +58863,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Bank robbery",
         Amount: 1,
-        AchievementDescription: "Complete 'Bank robbery' 1 time",
+        AchievementDescription: "完成“银行抢劫” 1 次",
         Picture: "resources/images/mission_bankRobbery.png",
         PictureUncompleted: "resources/images/mission_busy_bankRobbery.png",
         Completed: false,
@@ -58875,7 +58875,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Bank robbery",
         Amount: 25,
-        AchievementDescription: "Complete 'Bank robbery' 25 times",
+        AchievementDescription: "完成“银行抢劫” 25 次",
         Picture: "resources/images/mission_bankRobbery.png",
         PictureUncompleted: "resources/images/mission_busy_bankRobbery.png",
         Completed: false,
@@ -58887,7 +58887,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Bank robbery",
         Amount: 100,
-        AchievementDescription: "Complete 'Bank robbery' 100 times",
+        AchievementDescription: "完成“银行抢劫” 100 次",
         Picture: "resources/images/mission_bankRobbery.png",
         PictureUncompleted: "resources/images/mission_busy_bankRobbery.png",
         Completed: false,
@@ -58899,7 +58899,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Success rate",
         Amount: 80,
-        AchievementDescription: "Have all missions at 80% success rate",
+        AchievementDescription: "所有的任务 80% 成功率",
         Picture: "resources/images/achievement_chance.png",
         PictureUncompleted: "resources/images/achievement_busy_chance.png",
         Completed: false,
@@ -58911,7 +58911,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Success rate",
         Amount: 90,
-        AchievementDescription: "Have all missions at 90% success rate",
+        AchievementDescription: "所有的任务 90% 成功率",
         Picture: "resources/images/achievement_chance.png",
         PictureUncompleted: "resources/images/achievement_busy_chance.png",
         Completed: false,
@@ -58923,7 +58923,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Collections",
         AchievementType: "Car collection",
         Amount: 1,
-        AchievementDescription: "Complete the car collection 1 time",
+        AchievementDescription: "完成车辆收集1次",
         Picture: "resources/images/mission_stealCar.png",
         PictureUncompleted: "resources/images/mission_busy_stealCar.png",
         Completed: false,
@@ -58935,7 +58935,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Collections",
         AchievementType: "Car collection",
         Amount: 5,
-        AchievementDescription: "Complete the car collection 5 times",
+        AchievementDescription: "完成车辆收集5次",
         Picture: "resources/images/mission_stealCar.png",
         PictureUncompleted: "resources/images/mission_busy_stealCar.png",
         Completed: false,
@@ -58947,7 +58947,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Collections",
         AchievementType: "Car collection",
         Amount: 25,
-        AchievementDescription: "Complete the car collection 25 times",
+        AchievementDescription: "完成车辆收集25次",
         Picture: "resources/images/mission_stealCar.png",
         PictureUncompleted: "resources/images/mission_busy_stealCar.png",
         Completed: false,
@@ -58959,7 +58959,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Collections",
         AchievementType: "Painting collection",
         Amount: 1,
-        AchievementDescription: "Complete the painting collection 1 time",
+        AchievementDescription: "完成书画收藏1次",
         Picture: "resources/images/mission_robMuseum.png",
         PictureUncompleted: "resources/images/mission_busy_robMuseum.png",
         Completed: false,
@@ -58971,7 +58971,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Collections",
         AchievementType: "Painting collection",
         Amount: 5,
-        AchievementDescription: "Complete the painting collection 5 times",
+        AchievementDescription: "完成书画收藏5次",
         Picture: "resources/images/mission_robMuseum.png",
         PictureUncompleted: "resources/images/mission_busy_robMuseum.png",
         Completed: false,
@@ -58983,7 +58983,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Collections",
         AchievementType: "Painting collection",
         Amount: 25,
-        AchievementDescription: "Complete the painting collection 25 times",
+        AchievementDescription: "完成书画收藏25次",
         Picture: "resources/images/mission_robMuseum.png",
         PictureUncompleted: "resources/images/mission_busy_robMuseum.png",
         Completed: false,
@@ -58995,7 +58995,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "General",
         AchievementType: "Level",
         Amount: 10,
-        AchievementDescription: "Reach level 10",
+        AchievementDescription: "达到等级 10",
         Picture: "resources/images/achievement_level10.png",
         PictureUncompleted: "resources/images/achievement_busy_level10.png",
         Completed: false,
@@ -59007,7 +59007,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "General",
         AchievementType: "Level",
         Amount: 20,
-        AchievementDescription: "Reach level 20",
+        AchievementDescription: "达到等级 20",
         Picture: "resources/images/achievement_level20.png",
         PictureUncompleted: "resources/images/achievement_busy_level20.png",
         Completed: false,
@@ -59019,7 +59019,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "General",
         AchievementType: "Level",
         Amount: 30,
-        AchievementDescription: "Reach level 30",
+        AchievementDescription: "达到等级 30",
         Picture: "resources/images/achievement_level30.png",
         PictureUncompleted: "resources/images/achievement_busy_level30.png",
         Completed: false,
@@ -59031,7 +59031,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "General",
         AchievementType: "Level",
         Amount: 40,
-        AchievementDescription: "Reach level 40",
+        AchievementDescription: "达到等级 40",
         Picture: "resources/images/achievement_level40.png",
         PictureUncompleted: "resources/images/achievement_busy_level40.png",
         Completed: false,
@@ -59043,7 +59043,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "General",
         AchievementType: "Level",
         Amount: 50,
-        AchievementDescription: "Reach level 50",
+        AchievementDescription: "达到等级 50",
         Picture: "resources/images/achievement_level50.png",
         PictureUncompleted: "resources/images/achievement_busy_level50.png",
         Completed: false,
@@ -59055,7 +59055,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "General",
         AchievementType: "Level",
         Amount: 60,
-        AchievementDescription: "Reach level 60",
+        AchievementDescription: "达到等级 60",
         Picture: "resources/images/achievement_level60.png",
         PictureUncompleted: "resources/images/achievement_busy_level60.png",
         Completed: false,
@@ -59067,7 +59067,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "General",
         AchievementType: "Level",
         Amount: 70,
-        AchievementDescription: "Reach level 70",
+        AchievementDescription: "达到等级 70",
         Picture: "resources/images/achievement_level70.png",
         PictureUncompleted: "resources/images/achievement_busy_level70.png",
         Completed: false,
@@ -59079,7 +59079,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "General",
         AchievementType: "Level",
         Amount: 80,
-        AchievementDescription: "Reach level 80",
+        AchievementDescription: "达到等级 80",
         Picture: "resources/images/achievement_level80.png",
         PictureUncompleted: "resources/images/achievement_busy_level80.png",
         Completed: false,
@@ -59091,7 +59091,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "General",
         AchievementType: "Level",
         Amount: 90,
-        AchievementDescription: "Reach level 90",
+        AchievementDescription: "达到等级 90",
         Picture: "resources/images/achievement_level90.png",
         PictureUncompleted: "resources/images/achievement_busy_level90.png",
         Completed: false,
@@ -59103,7 +59103,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "General",
         AchievementType: "Level",
         Amount: 100,
-        AchievementDescription: "Reach level 100",
+        AchievementDescription: "达到等级 100",
         Picture: "resources/images/achievement_level100.png",
         PictureUncompleted: "resources/images/achievement_busy_level100.png",
         Completed: false,
@@ -59115,7 +59115,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Pick up change",
         Amount: 1000,
-        AchievementDescription: "Pick up $1,000",
+        AchievementDescription: "捡起 $1,000",
         Picture: "resources/images/achievement_pickUpChange1.png",
         PictureUncompleted: "resources/images/achievement_busy_pickUpChange1.png",
         Completed: false,
@@ -59127,7 +59127,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Pick up change",
         Amount: 10000,
-        AchievementDescription: "Pick up $10,000",
+        AchievementDescription: "捡起 $10,000",
         Picture: "resources/images/achievement_pickUpChange1.png",
         PictureUncompleted: "resources/images/achievement_busy_pickUpChange1.png",
         Completed: false,
@@ -59139,7 +59139,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Pick up change",
         Amount: 50000,
-        AchievementDescription: "Pick up $50,000",
+        AchievementDescription: "捡起 $50,000",
         Picture: "resources/images/achievement_pickUpChange2.png",
         PictureUncompleted: "resources/images/achievement_busy_pickUpChange2.png",
         Completed: false,
@@ -59151,7 +59151,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Pick up change",
         Amount: 250000,
-        AchievementDescription: "Pick up $250,000",
+        AchievementDescription: "捡起 $250,000",
         Picture: "resources/images/achievement_pickUpChange2.png",
         PictureUncompleted: "resources/images/achievement_busy_pickUpChange2.png",
         Completed: false,
@@ -59163,7 +59163,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Pick up change",
         Amount: 1000000,
-        AchievementDescription: "Pick up $1,000,000",
+        AchievementDescription: "捡起 $1,000,000",
         Picture: "resources/images/achievement_pickUpChange3.png",
         PictureUncompleted: "resources/images/achievement_busy_pickUpChange3.png",
         Completed: false,
@@ -59175,7 +59175,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "Missions",
         AchievementType: "Pick up change",
         Amount: 5000000,
-        AchievementDescription: "Pick up $5,000,000",
+        AchievementDescription: "捡起 $5,000,000",
         Picture: "resources/images/achievement_pickUpChange3.png",
         PictureUncompleted: "resources/images/achievement_busy_pickUpChange3.png",
         Completed: false,
@@ -59187,7 +59187,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "General",
         AchievementType: "Collect bullets",
         Amount: 1000,
-        AchievementDescription: "Collect 1,000 bullets",
+        AchievementDescription: "搜集 1,000 子弹",
         Picture: "resources/images/achievement_collectBullets1.png",
         PictureUncompleted: "resources/images/achievement_busy_collectBullets1.png",
         Completed: false,
@@ -59199,7 +59199,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "General",
         AchievementType: "Collect bullets",
         Amount: 25000,
-        AchievementDescription: "Collect 25,000 bullets",
+        AchievementDescription: "搜集 25,000 子弹",
         Picture: "resources/images/achievement_collectBullets1.png",
         PictureUncompleted: "resources/images/achievement_busy_collectBullets1.png",
         Completed: false,
@@ -59211,7 +59211,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "General",
         AchievementType: "Collect bullets",
         Amount: 500000,
-        AchievementDescription: "Collect 500,000 bullets",
+        AchievementDescription: "搜集 500,000 子弹",
         Picture: "resources/images/achievement_collectBullets2.png",
         PictureUncompleted: "resources/images/achievement_busy_collectBullets2.png",
         Completed: false,
@@ -59223,7 +59223,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "General",
         AchievementType: "Collect bullets",
         Amount: 5000000,
-        AchievementDescription: "Collect 5,000,000 bullets",
+        AchievementDescription: "搜集 5,000,000 子弹",
         Picture: "resources/images/achievement_collectBullets2.png",
         PictureUncompleted: "resources/images/achievement_busy_collectBullets2.png",
         Completed: false,
@@ -59235,7 +59235,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "General",
         AchievementType: "Collect bullets",
         Amount: 50000000,
-        AchievementDescription: "Collect 50,000,000 bullets",
+        AchievementDescription: "搜集 50,000,000 子弹",
         Picture: "resources/images/achievement_collectBullets3.png",
         PictureUncompleted: "resources/images/achievement_busy_collectBullets3.png",
         Completed: false,
@@ -59247,7 +59247,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "General",
         AchievementType: "Collect bullets",
         Amount: 500000000,
-        AchievementDescription: "Collect 500,000,000 bullets",
+        AchievementDescription: "搜集 500,000,000 子弹",
         Picture: "resources/images/achievement_collectBullets3.png",
         PictureUncompleted: "resources/images/achievement_busy_collectBullets3.png",
         Completed: false,
@@ -59259,7 +59259,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "General",
         AchievementType: "Money per second",
         Amount: 100,
-        AchievementDescription: "Reach $100 per second",
+        AchievementDescription: "达到 $100 收入每秒",
         Picture: "resources/images/achievement_pickUpChange1.png",
         PictureUncompleted: "resources/images/achievement_busy_pickUpChange1.png",
         Completed: false,
@@ -59271,7 +59271,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "General",
         AchievementType: "Money per second",
         Amount: 5000,
-        AchievementDescription: "Reach $5,000 per second",
+        AchievementDescription: "达到 $5,000 收入每秒",
         Picture: "resources/images/achievement_pickUpChange1.png",
         PictureUncompleted: "resources/images/achievement_busy_pickUpChange1.png",
         Completed: false,
@@ -59283,7 +59283,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "General",
         AchievementType: "Money per second",
         Amount: 100000,
-        AchievementDescription: "Reach $100,000 per second",
+        AchievementDescription: "达到 $100,000 收入每秒",
         Picture: "resources/images/achievement_pickUpChange2.png",
         PictureUncompleted: "resources/images/achievement_busy_pickUpChange2.png",
         Completed: false,
@@ -59295,7 +59295,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "General",
         AchievementType: "Money per second",
         Amount: 5000000,
-        AchievementDescription: "Reach $5,000,000 per second",
+        AchievementDescription: "达到 $5,000,000 收入每秒",
         Picture: "resources/images/achievement_pickUpChange2.png",
         PictureUncompleted: "resources/images/achievement_busy_pickUpChange2.png",
         Completed: false,
@@ -59307,7 +59307,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "General",
         AchievementType: "Money per second",
         Amount: 25000000,
-        AchievementDescription: "Reach $25,000,000 per second",
+        AchievementDescription: "达到 $25,000,000 收入每秒",
         Picture: "resources/images/achievement_pickUpChange3.png",
         PictureUncompleted: "resources/images/achievement_busy_pickUpChange3.png",
         Completed: false,
@@ -59319,7 +59319,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "General",
         AchievementType: "Money per second",
         Amount: 100000000,
-        AchievementDescription: "Reach $100,000,000 per second",
+        AchievementDescription: "达到 $100,000,000 收入每秒",
         Picture: "resources/images/achievement_pickUpChange3.png",
         PictureUncompleted: "resources/images/achievement_busy_pickUpChange3.png",
         Completed: false,
@@ -59331,7 +59331,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "War zone",
         AchievementType: "Civella family",
         Amount: 1,
-        AchievementDescription: "Win a fight against the Civella family",
+        AchievementDescription: "赢得与Civella家族的战斗",
         Picture: "resources/images/rivalGang1.png",
         PictureUncompleted: "resources/images/achievement_busy_rivalGang1.png",
         Completed: false,
@@ -59343,7 +59343,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "War zone",
         AchievementType: "Giordano family",
         Amount: 1,
-        AchievementDescription: "Win a fight against the Giordano family",
+        AchievementDescription: "赢得与佐丹奴家族的战斗",
         Picture: "resources/images/rivalGang2.png",
         PictureUncompleted: "resources/images/achievement_busy_rivalGang2.png",
         Completed: false,
@@ -59355,7 +59355,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "War zone",
         AchievementType: "Lanza family",
         Amount: 1,
-        AchievementDescription: "Win a fight against the Lanza family",
+        AchievementDescription: "赢得与兰扎家族的战斗",
         Picture: "resources/images/rivalGang3.png",
         PictureUncompleted: "resources/images/achievement_busy_rivalGang3.png",
         Completed: false,
@@ -59367,7 +59367,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "War zone",
         AchievementType: "Cerrito family",
         Amount: 1,
-        AchievementDescription: "Win a fight against the Cerrito family",
+        AchievementDescription: "赢得与Cerrito家族的战斗",
         Picture: "resources/images/rivalGang4.png",
         PictureUncompleted: "resources/images/achievement_busy_rivalGang4.png",
         Completed: false,
@@ -59379,7 +59379,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "War zone",
         AchievementType: "Dragna family",
         Amount: 1,
-        AchievementDescription: "Win a fight against the Dragna family",
+        AchievementDescription: "赢得与德拉格纳家族的战斗",
         Picture: "resources/images/rivalGang5.png",
         PictureUncompleted: "resources/images/achievement_busy_rivalGang5.png",
         Completed: false,
@@ -59391,7 +59391,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "War zone",
         AchievementType: "Gambino family",
         Amount: 1,
-        AchievementDescription: "Win a fight against the Gambino family",
+        AchievementDescription: "赢得与甘比诺家族的战斗",
         Picture: "resources/images/rivalGang6.png",
         PictureUncompleted: "resources/images/achievement_busy_rivalGang6.png",
         Completed: false,
@@ -59403,7 +59403,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "War zone",
         AchievementType: "Colombo family",
         Amount: 1,
-        AchievementDescription: "Win a fight against the Colombo family",
+        AchievementDescription: "赢得与科伦坡家族的战斗",
         Picture: "resources/images/rivalGang7.png",
         PictureUncompleted: "resources/images/achievement_busy_rivalGang7.png",
         Completed: false,
@@ -59415,7 +59415,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "War zone",
         AchievementType: "Genovese family",
         Amount: 1,
-        AchievementDescription: "Win a fight against the Genovese family",
+        AchievementDescription: "赢得与吉诺维斯家族的战斗",
         Picture: "resources/images/rivalGang8.png",
         PictureUncompleted: "resources/images/achievement_busy_rivalGang8.png",
         Completed: false,
@@ -59427,7 +59427,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Class: "War zone",
         AchievementType: "Lucchese family",
         Amount: 1,
-        AchievementDescription: "Win a fight against the Lucchese family",
+        AchievementDescription: "赢得与卢切塞家族的斗争",
         Picture: "resources/images/rivalGang9.png",
         PictureUncompleted: "resources/images/achievement_busy_rivalGang9.png",
         Completed: false,
@@ -60920,7 +60920,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 3,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Thugs will earn more money"
+        DescriptionUpgrade: "流氓会赚更多的钱"
     }, {
         NameUpgrade: "Thug II",
         Price: 15000,
@@ -60930,7 +60930,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 7,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Thugs will earn more money"
+        DescriptionUpgrade: "流氓会赚更多的钱"
     }, {
         NameUpgrade: "Thug III",
         Price: 150000,
@@ -60940,7 +60940,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 12,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Thugs will earn more money"
+        DescriptionUpgrade: "流氓会赚更多的钱"
     }, {
         NameUpgrade: "Hooker I",
         Price: 1000,
@@ -60950,7 +60950,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 4,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Hookers will earn more money"
+        DescriptionUpgrade: "妓女会赚更多的钱"
     }, {
         NameUpgrade: "Hooker II",
         Price: 45000,
@@ -60960,7 +60960,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 9,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Hookers will earn more money"
+        DescriptionUpgrade: "妓女会赚更多的钱"
     }, {
         NameUpgrade: "Hooker III",
         Price: 350000,
@@ -60970,7 +60970,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 14,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Hookers will earn more money"
+        DescriptionUpgrade: "妓女会赚更多的钱"
     }, {
         NameUpgrade: "Thief I",
         Price: 7500,
@@ -60980,7 +60980,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 6,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Thieves will earn more money"
+        DescriptionUpgrade: "盗贼会赚更多的钱"
     }, {
         NameUpgrade: "Thief II",
         Price: 100000,
@@ -60990,7 +60990,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 11,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Thieves will earn more money"
+        DescriptionUpgrade: "盗贼会赚更多的钱"
     }, {
         NameUpgrade: "Thief III",
         Price: 1000000,
@@ -61000,7 +61000,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 17,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Thieves will earn more money"
+        DescriptionUpgrade: "盗贼会赚更多的钱"
     }, {
         NameUpgrade: "Associate I",
         Price: 75000,
@@ -61010,7 +61010,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 10,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Associates will earn more money"
+        DescriptionUpgrade: "协会会赚更多的钱"
     }, {
         NameUpgrade: "Associate II",
         Price: 500000,
@@ -61020,7 +61020,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 15,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Associates will earn more money"
+        DescriptionUpgrade: "协会会赚更多的钱"
     }, {
         NameUpgrade: "Associate III",
         Price: 2500000,
@@ -61030,7 +61030,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 20,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Associates will earn more money"
+        DescriptionUpgrade: "协会会赚更多的钱"
     }, {
         NameUpgrade: "Soldier I",
         Price: 220000,
@@ -61040,7 +61040,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 13,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Soldiers will earn more money"
+        DescriptionUpgrade: "士兵会赚更多的钱"
     }, {
         NameUpgrade: "Soldier II",
         Price: 1500000,
@@ -61050,7 +61050,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 19,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Soldiers will earn more money"
+        DescriptionUpgrade: "士兵会赚更多的钱"
     }, {
         NameUpgrade: "Soldier III",
         Price: 25000000,
@@ -61060,7 +61060,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 25,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Soldiers will earn more money"
+        DescriptionUpgrade: "士兵会赚更多的钱"
     }, {
         NameUpgrade: "Caporegime I",
         Price: 750000,
@@ -61070,7 +61070,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 16,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Caporegimes will earn more money"
+        DescriptionUpgrade: "Caporegimes会赚更多的钱"
     }, {
         NameUpgrade: "Caporegime II",
         Price: 10000000,
@@ -61080,7 +61080,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 24,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Caporegimes will earn more money"
+        DescriptionUpgrade: "Caporegimes会赚更多的钱"
     }, {
         NameUpgrade: "Caporegime III",
         Price: 250000000,
@@ -61090,7 +61090,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 29,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Caporegimes will earn more money"
+        DescriptionUpgrade: "Caporegimes会赚更多的钱"
     }, {
         NameUpgrade: "StreetBoss I",
         Price: 6000000,
@@ -61100,7 +61100,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 22,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "StreetBosses will earn more money"
+        DescriptionUpgrade: "街头老大会赚更多的钱"
     }, {
         NameUpgrade: "StreetBoss II",
         Price: 150000000,
@@ -61110,7 +61110,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 27,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "StreetBosses will earn more money"
+        DescriptionUpgrade: "街头老大会赚更多的钱"
     }, {
         NameUpgrade: "StreetBoss III",
         Price: 1000000000,
@@ -61120,7 +61120,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 32,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "StreetBosses will earn more money"
+        DescriptionUpgrade: "街头老大会赚更多的钱"
     }, {
         NameUpgrade: "Consigliere I",
         Price: 100000000,
@@ -61130,7 +61130,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 26,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Consiglieres will earn more money"
+        DescriptionUpgrade: "军师会赚更多的钱"
     }, {
         NameUpgrade: "Consigliere II",
         Price: 500000000,
@@ -61140,7 +61140,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 31,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Consiglieres will earn more money"
+        DescriptionUpgrade: "军师会赚更多的钱"
     }, {
         NameUpgrade: "Consigliere III",
         Price: 15000000000,
@@ -61150,7 +61150,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 38,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Consiglieres will earn more money"
+        DescriptionUpgrade: "军师会赚更多的钱"
     }, {
         NameUpgrade: "Underboss I",
         Price: 2000000000,
@@ -61160,7 +61160,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 33,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Underbosses will earn more money"
+        DescriptionUpgrade: "幕后老板会赚更多的钱"
     }, {
         NameUpgrade: "Underboss II",
         Price: 6000000000,
@@ -61170,7 +61170,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 36,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Underbosses will earn more money"
+        DescriptionUpgrade: "幕后老板会赚更多的钱"
     }, {
         NameUpgrade: "Underboss III",
         Price: 50000000000,
@@ -61180,7 +61180,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 40,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Underbosses will earn more money"
+        DescriptionUpgrade: "幕后老板会赚更多的钱"
     }]
 }, 0, 0, 0, 0, 0, 0, [AM.store, "Upgrades"], 0));
 (Ext.cmd.derive("AM.view.AchievementsContainer", Ext.container.Container, {
@@ -61770,7 +61770,7 @@ Ext.define("Ext.layout.container.border.Region", {
                     xtype: "label",
                     id: "collectionItemLabel",
                     cls: "collectionItemLabel",
-                    html: "You found a collection piece!",
+                    html: "你找到了一件收藏品!",
                     hidden: true
                 }, {
                     xtype: "image",
@@ -62018,7 +62018,7 @@ Ext.define("Ext.layout.container.border.Region", {
                     store: "Upgrades",
                     itemSelector: "div.upgrade",
                     singleSelect: true,
-                    tpl: new Ext.XTemplate('<tpl for=".">', '<tpl if="[AM.MySharedData.currentLevel] &gt;= UnlockLevel && Bought == true">', '<div data-qtip="{NameUpgrade}<br> Price: ${Price:this.formatMoney}<br> {DescriptionUpgrade}" class="upgrade">', '<p hidden="hidden">{NameUpgrade}</p>', '<img src="{Picture}", class="upgradePicture">', "</div>", "<tpl else>", '<div data-qtip="{NameUpgrade}<br> Unlocks at level: {UnlockLevel}" class="upgrade">', '<p hidden="hidden">{NameUpgrade}</p>', '<img src="{PictureUncompleted}", class="upgradeFalsePicture">', "</div>", "</tpl>", "</tpl>", {
+                    tpl: new Ext.XTemplate('<tpl for=".">', '<tpl if="[AM.MySharedData.currentLevel] &gt;= UnlockLevel && Bought == true">', '<div data-qtip="{NameUpgrade}<br> Price: ${Price:this.formatMoney}<br> {DescriptionUpgrade}" class="upgrade">', '<p hidden="hidden">{NameUpgrade}</p>', '<img src="{Picture}", class="upgradePicture">', "</div>", "<tpl else>", '<div data-qtip="{NameUpgrade}<br> 解锁在等级: {UnlockLevel}" class="upgrade">', '<p hidden="hidden">{NameUpgrade}</p>', '<img src="{PictureUncompleted}", class="upgradeFalsePicture">', "</div>", "</tpl>", "</tpl>", {
                         formatMoney: function (e) {
                             var o = e;
                             var m = 0;
