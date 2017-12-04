@@ -55292,7 +55292,7 @@ Ext.define("Ext.layout.container.border.Region", {
         AM.MySharedData.totalBulletsCollected += AM.MySharedData.collectBullets;
         AM.MySharedData.totalBulletsCollectedThisReset += AM.MySharedData.collectBullets;
         var c = Ext.getCmp("totalBulletsCollectedLabel");
-        c.setText("子弹收集: " + i.formatMoney(AM.MySharedData.totalBulletsCollected, 0) + " (This reset: " + i.formatMoney(AM.MySharedData.totalBulletsCollectedThisReset, 0) + ") ");
+        c.setText("子弹收集: " + i.formatMoney(AM.MySharedData.totalBulletsCollected, 0) + " (这个重置: " + i.formatMoney(AM.MySharedData.totalBulletsCollectedThisReset, 0) + ") ");
         var b = Ext.getCmp("generalAchievementsPanel");
         var h = Ext.getCmp("GeneralAchievementsOverview");
         var g = h.getStore();
@@ -55314,7 +55314,7 @@ Ext.define("Ext.layout.container.border.Region", {
             }
         });
         h.refresh();
-        b.setTitle("总成绩 " + earnedAchievements + "/" + totalAchievements + "  (" + earnedPoints + "/" + totalPoints + " points)");
+        b.setTitle("总成绩 " + earnedAchievements + "/" + totalAchievements + "  (" + earnedPoints + "/" + totalPoints + " 点)");
         AM.MySharedData.collectBullets = 0;
         var a = Ext.getCmp("totalBulletsLabel");
         a.setText("子弹: " + i.formatMoney(AM.MySharedData.totalBullets, 0));
@@ -55341,7 +55341,7 @@ Ext.define("Ext.layout.container.border.Region", {
                 a.data.Price = Math.floor(a.data.Price * 1.1);
                 AM.MySharedData.bulletsPerMinute = Math.round((AM.MySharedData.bulletsPerMinute + a.data.Bullets) * 10) / 10;
                 var g = Ext.getCmp("bulletsSpeedLabel");
-                g.setText("Per minute: " + h.formatMoney(AM.MySharedData.bulletsPerMinute, 2));
+                g.setText("每分钟: " + h.formatMoney(AM.MySharedData.bulletsPerMinute, 2));
                 b.refresh()
             }
         }
@@ -55428,7 +55428,7 @@ Ext.define("Ext.layout.container.border.Region", {
                 AM.MySharedData.totalRecruitsBustedOut++;
                 AM.MySharedData.totalRecruitsBustedOutThisReset++;
                 var r = Ext.getCmp("totalRecruitsBustedOutLabel");
-                r.setText("新兵出局: " + p.formatMoney(AM.MySharedData.totalRecruitsBustedOut, 0) + " (This reset: " + p.formatMoney(AM.MySharedData.totalRecruitsBustedOutThisReset, 0) + ") ");
+                r.setText("新兵出局: " + p.formatMoney(AM.MySharedData.totalRecruitsBustedOut, 0) + " (这个重置: " + p.formatMoney(AM.MySharedData.totalRecruitsBustedOutThisReset, 0) + ") ");
                 if (AM.MySharedData.totalRecruitsBustedOut > 5) {
                     var c = Ext.getCmp("lawyerTitleLabel");
                     c.show();
@@ -55866,7 +55866,7 @@ Ext.define("Ext.layout.container.border.Region", {
                 b.loadData(JSON.parse(localStorage.getItem("saveWorker")), false)
             }
             if (AM.MySharedData.levelFactory == 7) {
-                F.setText("Max upgrade")
+                F.setText("最大升级")
             }
         } else {
             var aB = Ext.getCmp("bulletsLabel");
@@ -55946,66 +55946,66 @@ Ext.define("Ext.layout.container.border.Region", {
         var e = Ext.getCmp("totalMoneyEarnedLabel");
         e.setText("用新兵赚的钱: $" + aq.formatMoney(AM.MySharedData.totalMoneyEarned, 0) + " (这个重置: $" + aq.formatMoney(AM.MySharedData.totalMoneyEarnedThisReset, 0) + ") ");
         var h = Ext.getCmp("totalMoneyMadeWithMissionsLabel");
-        h.setText("Money made with missions: $" + aq.formatMoney(AM.MySharedData.totalMoneyMadeWithMissions, 0) + " (This reset: $" + aq.formatMoney(AM.MySharedData.totalMoneyMadeWithMissionsThisReset, 0) + ") ");
+        h.setText("做任务获得的钱: $" + aq.formatMoney(AM.MySharedData.totalMoneyMadeWithMissions, 0) + " (这个重置: $" + aq.formatMoney(AM.MySharedData.totalMoneyMadeWithMissionsThisReset, 0) + ") ");
         var M = Ext.getCmp("totalMoneyPickedUpLabel");
-        M.setText("Money picked up: $" + aq.formatMoney(AM.MySharedData.totalMoneyPickedUp, 0) + " (This reset: $" + aq.formatMoney(AM.MySharedData.totalMoneyPickedUpThisReset, 0) + ") ");
+        M.setText("钱拾起: $" + aq.formatMoney(AM.MySharedData.totalMoneyPickedUp, 0) + " (这个重置: $" + aq.formatMoney(AM.MySharedData.totalMoneyPickedUpThisReset, 0) + ") ");
         var B = Ext.getCmp("totalRecruitsBustedOutLabel");
-        B.setText("Recruits busted out: " + aq.formatMoney(AM.MySharedData.totalRecruitsBustedOut, 0) + " (This reset: " + aq.formatMoney(AM.MySharedData.totalRecruitsBustedOutThisReset, 0) + ") ");
+        B.setText("新兵出局: " + aq.formatMoney(AM.MySharedData.totalRecruitsBustedOut, 0) + " (这个重置: " + aq.formatMoney(AM.MySharedData.totalRecruitsBustedOutThisReset, 0) + ") ");
         var p = Ext.getCmp("totalRecruitsReleasedLabel");
-        p.setText("Recruits released: " + aq.formatMoney(AM.MySharedData.totalRecruitsReleased, 0) + " (This reset: " + aq.formatMoney(AM.MySharedData.totalRecruitsReleasedThisReset, 0) + ") ");
+        p.setText("新兵释放: " + aq.formatMoney(AM.MySharedData.totalRecruitsReleased, 0) + " (这个重置: " + aq.formatMoney(AM.MySharedData.totalRecruitsReleasedThisReset, 0) + ") ");
         var U = Ext.getCmp("totalMissionsSucceededLabel");
-        U.setText("Missions succeeded: " + aq.formatMoney(AM.MySharedData.totalMissionsSucceeded, 0) + " (This reset: " + aq.formatMoney(AM.MySharedData.totalMissionsSucceededThisReset, 0) + ") ");
+        U.setText("任务成功: " + aq.formatMoney(AM.MySharedData.totalMissionsSucceeded, 0) + " (这个重置: " + aq.formatMoney(AM.MySharedData.totalMissionsSucceededThisReset, 0) + ") ");
         var w = Ext.getCmp("totalBulletsCollectedLabel");
-        w.setText("Bullets collected: " + aq.formatMoney(AM.MySharedData.totalBulletsCollected, 0) + " (This reset: " + aq.formatMoney(AM.MySharedData.totalBulletsCollectedThisReset, 0) + ") ");
+        w.setText("子弹收集: " + aq.formatMoney(AM.MySharedData.totalBulletsCollected, 0) + " (这个重置: " + aq.formatMoney(AM.MySharedData.totalBulletsCollectedThisReset, 0) + ") ");
         var D = Ext.getCmp("totalHonorEarnedLabel");
-        D.setText("Honor earned: " + aq.formatMoney(AM.MySharedData.totalHonorEarned, 0) + " (This reset: " + aq.formatMoney(AM.MySharedData.totalHonorEarnedThisReset, 0) + ") ");
+        D.setText("声誉获得: " + aq.formatMoney(AM.MySharedData.totalHonorEarned, 0) + " (这个重置: " + aq.formatMoney(AM.MySharedData.totalHonorEarnedThisReset, 0) + ") ");
         var av = Ext.getCmp("currentReputationLabel");
-        av.setText("Current reputation: " + aq.formatMoney(AM.MySharedData.currentReputation, 1));
+        av.setText("目前的声誉: " + aq.formatMoney(AM.MySharedData.currentReputation, 1));
         var G = Ext.getCmp("moneyPerSecondsIncreaseButton");
-        G.setText("+2% $ps: " + aq.formatMoney((AM.MySharedData.moneyPerSecondPoints + 1) * 5, 0) + " reputation");
+        G.setText("+2% $ps: " + aq.formatMoney((AM.MySharedData.moneyPerSecondPoints + 1) * 5, 0) + " 声誉");
         var ae = Ext.getCmp("moneyPerSecondsIncreaseLabel");
-        ae.setText(" Total $ps increase: " + aq.formatMoney(AM.MySharedData.moneyPerSecondPoints * 2, 0) + "%");
+        ae.setText(" 总 $ps 增加: " + aq.formatMoney(AM.MySharedData.moneyPerSecondPoints * 2, 0) + "%");
         var ar = Ext.getCmp("experiencePerSecondsIncreaseButton");
-        ar.setText("+1% experience: " + aq.formatMoney((AM.MySharedData.experiencePerSecondPoints + 1) * 5, 0) + " reputation");
+        ar.setText("+1% 经验: " + aq.formatMoney((AM.MySharedData.experiencePerSecondPoints + 1) * 5, 0) + " 声誉");
         var q = Ext.getCmp("experiencePerSecondsIncreaseLabel");
-        q.setText(" Total experience increase: " + aq.formatMoney(AM.MySharedData.experiencePerSecondPoints, 0) + "%");
+        q.setText(" 总经验增加: " + aq.formatMoney(AM.MySharedData.experiencePerSecondPoints, 0) + "%");
         var aA = Ext.getCmp("moneyPerMissionIncreaseButton");
-        aA.setText("+5% mission rewards: " + aq.formatMoney((AM.MySharedData.moneyPerMissionPoints + 1) * 5, 0) + " reputation");
+        aA.setText("+5% 任务奖励: " + aq.formatMoney((AM.MySharedData.moneyPerMissionPoints + 1) * 5, 0) + " 声誉");
         var az = Ext.getCmp("moneyPerMissionIncreaseLabel");
-        az.setText(" Total mission rewards increase: " + aq.formatMoney(AM.MySharedData.moneyPerMissionPoints * 5, 0) + "%");
+        az.setText(" 总任务奖励增加: " + aq.formatMoney(AM.MySharedData.moneyPerMissionPoints * 5, 0) + "%");
         var ad = Ext.getCmp("missionAmountIncreaseButton");
-        ad.setText("+1 maximum missions: " + aq.formatMoney(Math.pow(10, (AM.MySharedData.missionAmountPoints + 1)) * 50, 0) + " reputation");
+        ad.setText("+1 最高任务: " + aq.formatMoney(Math.pow(10, (AM.MySharedData.missionAmountPoints + 1)) * 50, 0) + " 声誉");
         var R = Ext.getCmp("missionAmountIncreaseLabel");
-        R.setText(" Maximum missions: " + (AM.MySharedData.maxAmountOfMissions + AM.MySharedData.missionAmountPoints));
+        R.setText(" 最高任务: " + (AM.MySharedData.maxAmountOfMissions + AM.MySharedData.missionAmountPoints));
         var X = Ext.getCmp("missionSuccessIncreaseButton");
         if (AM.MySharedData.missionSuccessPoints <= 9) {
-            X.setText("+1% maximum success rate: " + aq.formatMoney((AM.MySharedData.missionSuccessPoints + 1) * 100, 0) + " reputation")
+            X.setText("+1% 最大成功率: " + aq.formatMoney((AM.MySharedData.missionSuccessPoints + 1) * 100, 0) + " 声誉")
         } else {
-            X.setText("Maximum success rate")
+            X.setText("最大成功率")
         }
         var aE = Ext.getCmp("missionSuccessIncreaseLabel");
-        aE.setText(" Maximum success rate: " + (80 + AM.MySharedData.missionSuccessPoints) + "%");
+        aE.setText(" 最大成功率: " + (80 + AM.MySharedData.missionSuccessPoints) + "%");
         var S = Ext.getCmp("missionStartSuccessIncreaseButton");
         if (AM.MySharedData.missionStartSuccessPoints <= 19) {
-            S.setText("+1% base success rate: " + aq.formatMoney((AM.MySharedData.missionStartSuccessPoints + 1) * 100, 0) + " reputation")
+            S.setText("+1% 基本成功率: " + aq.formatMoney((AM.MySharedData.missionStartSuccessPoints + 1) * 100, 0) + " 声誉")
         } else {
-            S.setText("Maximum success rate")
+            S.setText("最大成功率")
         }
         var aG = Ext.getCmp("missionStartSuccessIncreaseLabel");
-        aG.setText(" Success rate: " + (50 + AM.MySharedData.missionStartSuccessPoints) + "%");
+        aG.setText(" 成功率: " + (50 + AM.MySharedData.missionStartSuccessPoints) + "%");
         var H = Ext.getCmp("useGunsCheckbox");
         if (AM.MySharedData.useGunsCheckboxBool) {
             H.setValue(true)
         }
         aq.calcAttackPower();
         var d = Ext.getCmp("totalHonorLabel");
-        d.setText("Honor: " + aq.formatMoney(AM.MySharedData.totalHonor, 0));
+        d.setText("荣誉: " + aq.formatMoney(AM.MySharedData.totalHonor, 0));
         var at = Ext.getCmp("freeLandLabel");
-        at.setText("Free land: " + aq.formatMoney(AM.MySharedData.land, 0));
+        at.setText("自由之地: " + aq.formatMoney(AM.MySharedData.land, 0));
         var ay = Ext.getCmp("employedBuildersLabel");
-        ay.setText("Employed: " + aq.formatMoney(AM.MySharedData.builders, 0));
+        ay.setText("就业: " + aq.formatMoney(AM.MySharedData.builders, 0));
         var u = Ext.getCmp("buildersPriceLabel");
-        u.setText("Price: " + aq.formatMoney(AM.MySharedData.buildersPrice, 0));
+        u.setText("价格: " + aq.formatMoney(AM.MySharedData.buildersPrice, 0));
         var an = Ext.getCmp("missionOverview");
         var a = an.getStore();
         a.each(function (aJ, i) {
@@ -56066,7 +56066,7 @@ Ext.define("Ext.layout.container.border.Region", {
                 }
             }
         });
-        c.setTitle("Recruit achievements " + ax + "/" + k + "  (" + aI + "/" + I + " points)");
+        c.setTitle("招聘成就 " + ax + "/" + k + "  (" + aI + "/" + I + " 点)");
         I = 0;
         aI = 0;
         k = 0;
@@ -56081,7 +56081,7 @@ Ext.define("Ext.layout.container.border.Region", {
                 }
             }
         });
-        ah.setTitle("Mission achievements " + ax + "/" + k + "  (" + aI + "/" + I + " points)");
+        ah.setTitle("任务成就 " + ax + "/" + k + "  (" + aI + "/" + I + " 点)");
         I = 0;
         aI = 0;
         k = 0;
@@ -56096,7 +56096,7 @@ Ext.define("Ext.layout.container.border.Region", {
                 }
             }
         });
-        Y.setTitle("Collection achievements " + ax + "/" + k + "  (" + aI + "/" + I + " points)");
+        Y.setTitle("收集成就 " + ax + "/" + k + "  (" + aI + "/" + I + " 点)");
         I = 0;
         aI = 0;
         k = 0;
@@ -56111,7 +56111,7 @@ Ext.define("Ext.layout.container.border.Region", {
                 }
             }
         });
-        al.setTitle("General achievements " + ax + "/" + k + "  (" + aI + "/" + I + " points)");
+        al.setTitle("一般成就 " + ax + "/" + k + "  (" + aI + "/" + I + " 点)");
         I = 0;
         aI = 0;
         k = 0;
@@ -56126,14 +56126,14 @@ Ext.define("Ext.layout.container.border.Region", {
                 }
             }
         });
-        af.setTitle("War achievements " + ax + "/" + k + "  (" + aI + "/" + I + " points)");
+        af.setTitle("战争成就 " + ax + "/" + k + "  (" + aI + "/" + I + " 点)");
         AM.MySharedData.saveCounter = 30;
         var E = {
             run: function () {
                 var aN = Ext.getCmp("nextSaveLabel");
                 if (AM.MySharedData.saveCounter == 0) {
                     aq.saveGame();
-                    aN.setText("Game saved!");
+                    aN.setText("游戏已保存!");
                     AM.MySharedData.saveCounter = 30
                 } else {
                     aN.setText("距离下一次自动保存还有: " + AM.MySharedData.saveCounter + " 秒")
@@ -56162,13 +56162,13 @@ Ext.define("Ext.layout.container.border.Region", {
                 var aP = Ext.getCmp("tabPanel");
                 if (aP.activeTab.title == "Statistics") {
                     var aK = Ext.getCmp("totalMoneyEarnedLabel");
-                    aK.setText("Money earned with recruits: $" + aq.formatMoney(AM.MySharedData.totalMoneyEarned, 0) + " (This reset: $" + aq.formatMoney(AM.MySharedData.totalMoneyEarnedThisReset, 0) + ") ")
+                    aK.setText("用新兵赚的钱: $" + aq.formatMoney(AM.MySharedData.totalMoneyEarned, 0) + " (这个重置: $" + aq.formatMoney(AM.MySharedData.totalMoneyEarnedThisReset, 0) + ") ")
                 }
                 AM.MySharedData.saveCounter--;
                 var aO = Ext.getCmp("NextFightLabel");
                 if (AM.MySharedData.remainingWarSeconds > 0) {
                     AM.MySharedData.remainingWarSeconds--;
-                    aO.setText("Troops ready in: " + AM.MySharedData.remainingWarSeconds + " seconds")
+                    aO.setText("军队准备进入: " + AM.MySharedData.remainingWarSeconds + " 秒")
                 } else {
                     aO.setText("")
                 }
@@ -56189,7 +56189,7 @@ Ext.define("Ext.layout.container.border.Region", {
                 var aJ = Ext.getCmp("buildingOverview");
                 if (AM.MySharedData.queueDurationBuilding1 <= 0 && AM.MySharedData.refreshTurf == true) {
                     aM.setSrc("");
-                    aL.setText("Ready");
+                    aL.setText("准备");
                     aJ.getStore().findRecord("NameBuilding", AM.MySharedData.queueNameBuilding1).data.Level++;
                     aJ.refresh();
                     aq.updateBuilding(aJ.getStore().findRecord("NameBuilding", AM.MySharedData.queueNameBuilding1));
@@ -56246,7 +56246,7 @@ Ext.define("Ext.layout.container.border.Region", {
                         AM.MySharedData.totalRecruitsReleased++;
                         AM.MySharedData.totalRecruitsReleasedThisReset++;
                         var i = Ext.getCmp("totalRecruitsReleasedLabel");
-                        i.setText("Recruits released: " + b.formatMoney(AM.MySharedData.totalRecruitsReleased, 0) + " (This reset: " + b.formatMoney(AM.MySharedData.totalRecruitsReleasedThisReset, 0) + ") ")
+                        i.setText("新兵释放: " + b.formatMoney(AM.MySharedData.totalRecruitsReleased, 0) + " (这个重置: " + b.formatMoney(AM.MySharedData.totalRecruitsReleasedThisReset, 0) + ") ")
                     }
                     e.sort("Income", "ASC");
                     var k = Ext.getCmp("jailOverview");
@@ -56360,7 +56360,7 @@ Ext.define("Ext.layout.container.border.Region", {
                         }
                     });
                     n.refresh();
-                    b.setTitle("Recruit achievements " + o + "/" + a + "  (" + j + "/" + g + " points)")
+                    b.setTitle("招聘成就 " + o + "/" + a + "  (" + j + "/" + g + " 点)")
                 }
                 k.calcMoneyPerSec();
                 if (c.data.NameRecruit == "Thug") {
@@ -56390,7 +56390,7 @@ Ext.define("Ext.layout.container.border.Region", {
         var a = Ext.getCmp("fightResultGainsLabel");
         var b = Ext.getCmp("NextFightLabel");
         var q = Ext.getCmp("fightResultRewardLabel");
-        b.setText("Troops ready in: " + AM.MySharedData.remainingWarSeconds + " seconds");
+        b.setText("军队准备在: " + AM.MySharedData.remainingWarSeconds + " 秒");
         var e = Math.random();
         var j = Math.round(e * (g.data.RewardMax - g.data.RewardMin)) + g.data.RewardMin;
         var i = Math.round(e * (g.data.AttackPowerMax - g.data.AttackPowerMin)) + g.data.AttackPowerMin;
@@ -56402,9 +56402,9 @@ Ext.define("Ext.layout.container.border.Region", {
             AM.MySharedData.totalHonorEarned += j;
             AM.MySharedData.totalHonorEarnedThisReset += j;
             var r = Ext.getCmp("totalHonorLabel");
-            r.setText("Honor: " + x.formatMoney(AM.MySharedData.totalHonor, 0));
+            r.setText("荣誉: " + x.formatMoney(AM.MySharedData.totalHonor, 0));
             var s = Ext.getCmp("totalHonorEarnedLabel");
-            s.setText("Honor earned: " + x.formatMoney(AM.MySharedData.totalHonorEarned, 0) + " (This reset: " + x.formatMoney(AM.MySharedData.totalHonorEarnedThisReset, 0) + ") ");
+            s.setText("获得荣誉: " + x.formatMoney(AM.MySharedData.totalHonorEarned, 0) + " (这个重置: " + x.formatMoney(AM.MySharedData.totalHonorEarnedThisReset, 0) + ") ");
             g.data.ShowPower = true;
             var v = Ext.getCmp("rivalGangOverview");
             rowIndex = v.getStore().indexOf(g);
@@ -56413,10 +56413,10 @@ Ext.define("Ext.layout.container.border.Region", {
                 o.data.Active = true;
                 v.refresh()
             }
-            l.setText("Fight won");
+            l.setText("战斗胜利");
             l.el.replaceCls("fightResultLabelLost", "fightResultLabelWon");
-            a.setText("Reward:");
-            q.setText(j + " honor");
+            a.setText("奖励:");
+            q.setText(j + " 荣誉");
             var t = Ext.getCmp("AchievementsOverview");
             var d = t.getStore();
             var y = Ext.getCmp("warAchievementsPanel");
@@ -56438,19 +56438,19 @@ Ext.define("Ext.layout.container.border.Region", {
                 }
             });
             t.refresh();
-            y.setTitle("War achievements " + m + "/" + n + "  (" + h + "/" + c + " points)")
+            y.setTitle("战争成就 " + m + "/" + n + "  (" + h + "/" + c + " 点)")
         } else {
             var k = AM.MySharedData.money / 100;
             AM.MySharedData.money -= k;
-            l.setText("Fight lost");
+            l.setText("战斗失败");
             l.el.replaceCls("fightResultLabelWon", "fightResultLabelLost");
-            a.setText("Losses:");
+            a.setText("损失:");
             q.setText("$" + x.formatMoney(k, 2))
         }
         if (p.checked == true) {
             AM.MySharedData.totalBullets -= AM.MySharedData.amountOfBulletsWar;
             var w = Ext.getCmp("totalBulletsLabel");
-            w.setText("Bullets: " + x.formatMoney(AM.MySharedData.totalBullets, 0))
+            w.setText("子弹: " + x.formatMoney(AM.MySharedData.totalBullets, 0))
         }
     },
     calcMoneyPerSec: function () {
@@ -56467,7 +56467,7 @@ Ext.define("Ext.layout.container.border.Region", {
         }
         AM.MySharedData.moneyPerSec = a;
         var g = Ext.getCmp("secondLabel");
-        g.setText("Per second: $" + h.formatMoney(AM.MySharedData.moneyPerSec, 2));
+        g.setText("每秒: $" + h.formatMoney(AM.MySharedData.moneyPerSec, 2));
         var b = Ext.getCmp("generalAchievementsPanel");
         var d = Ext.getCmp("GeneralAchievementsOverview");
         var c = d.getStore();
@@ -56489,7 +56489,7 @@ Ext.define("Ext.layout.container.border.Region", {
             }
         });
         d.refresh();
-        b.setTitle("General achievements " + earnedAchievements + "/" + totalAchievements + "  (" + earnedPoints + "/" + totalPoints + " points)")
+        b.setTitle("一般成就 " + earnedAchievements + "/" + totalAchievements + "  (" + earnedPoints + "/" + totalPoints + " 点)")
     },
     calcMoneyPerClick: function () {
         var d = this;
@@ -56588,9 +56588,9 @@ Ext.define("Ext.layout.container.border.Region", {
         AM.MySharedData.amountOfBulletsWar = c;
         l.refresh();
         var a = Ext.getCmp("totalAttackPowerLabel");
-        a.setText("Attack Power: " + d);
+        a.setText("攻击力: " + d);
         var n = Ext.getCmp("useGunsCheckbox");
-        n.setBoxLabel("Use guns (every fight costs " + c + " bullets)")
+        n.setBoxLabel("使用枪支（每一个战斗的成本 " + c + " 子弹)")
     },
     useGuns: function () {
         var c = this;
@@ -56658,7 +56658,7 @@ Ext.define("Ext.layout.container.border.Region", {
         }
         r.updateTopContainer(AM.MySharedData.levelExp);
         var b = Ext.getCmp("buyFactoryButton");
-        b.setText("Buy factory: $250,000");
+        b.setText("购买工厂: $250,000");
         var F = Ext.getCmp("factoryImage");
         F.setSrc("");
         var x = Ext.getCmp("bulletsLabel");
@@ -56700,34 +56700,34 @@ Ext.define("Ext.layout.container.border.Region", {
         var a = Ext.getCmp("lawyerBar");
         a.updateProgress(0);
         var O = Ext.getCmp("lawyerNameLabel");
-        O.setText("Student");
+        O.setText("学生");
         var G = Ext.getCmp("activateLawyerButton");
         var J = Ext.getCmp("hireLawyerButton");
         var G = Ext.getCmp("activateLawyerButton");
         if (AM.MySharedData.laywerActiveBool) {
-            G.setText("Deactivate lawyer")
+            G.setText("停用律师")
         } else {
-            G.setText("Activate lawyer")
+            G.setText("激活律师")
         }
         var d = Ext.getCmp("totalMoneyEarnedLabel");
-        d.setText("Money earned with recruits: " + r.formatMoney(AM.MySharedData.totalMoneyEarned, 0) + " (This reset: " + r.formatMoney(AM.MySharedData.totalMoneyEarnedThisReset, 0) + ") ");
+        d.setText("用新兵赚的钱: " + r.formatMoney(AM.MySharedData.totalMoneyEarned, 0) + " (这个重置: " + r.formatMoney(AM.MySharedData.totalMoneyEarnedThisReset, 0) + ") ");
         var L = Ext.getCmp("totalMoneyMadeWithMissionsLabel");
-        L.setText("Money made with missions: $" + r.formatMoney(AM.MySharedData.totalMoneyMadeWithMissions, 0) + " (This reset: $" + r.formatMoney(AM.MySharedData.totalMoneyMadeWithMissionsThisReset, 0) + ") ");
+        L.setText("任务赚的钱: $" + r.formatMoney(AM.MySharedData.totalMoneyMadeWithMissions, 0) + " (这个重置: $" + r.formatMoney(AM.MySharedData.totalMoneyMadeWithMissionsThisReset, 0) + ") ");
         var P = Ext.getCmp("totalMoneyPickedUpLabel");
-        P.setText("Money picked up: $" + r.formatMoney(AM.MySharedData.totalMoneyPickedUp, 0) + " (This reset: $" + r.formatMoney(AM.MySharedData.totalMoneyPickedUpThisReset, 0) + ") ");
+        P.setText("捡到的钱: $" + r.formatMoney(AM.MySharedData.totalMoneyPickedUp, 0) + " (这个重置: $" + r.formatMoney(AM.MySharedData.totalMoneyPickedUpThisReset, 0) + ") ");
         var k = Ext.getCmp("totalRecruitsBustedOutLabel");
-        k.setText("Recruits busted out: " + AM.MySharedData.totalRecruitsBustedOut + " (This reset: " + r.formatMoney(AM.MySharedData.totalRecruitsBustedOutThisReset, 0) + ") ");
+        k.setText("新兵出局: " + AM.MySharedData.totalRecruitsBustedOut + " (这个重置: " + r.formatMoney(AM.MySharedData.totalRecruitsBustedOutThisReset, 0) + ") ");
         var n = Ext.getCmp("totalRecruitsReleasedLabel");
-        n.setText("Recruits released: " + r.formatMoney(AM.MySharedData.totalRecruitsReleased, 0) + " (This reset: " + r.formatMoney(AM.MySharedData.totalRecruitsReleasedThisReset, 0) + ") ");
+        n.setText("新兵释放: " + r.formatMoney(AM.MySharedData.totalRecruitsReleased, 0) + " (这个重置: " + r.formatMoney(AM.MySharedData.totalRecruitsReleasedThisReset, 0) + ") ");
         var I = Ext.getCmp("totalMissionsSucceededLabel");
-        I.setText("Missions succeeded: " + r.formatMoney(AM.MySharedData.totalMissionsSucceeded, 0) + " (This reset: " + r.formatMoney(AM.MySharedData.totalMissionsSucceededThisReset, 0) + ") ");
+        I.setText("任务成功: " + r.formatMoney(AM.MySharedData.totalMissionsSucceeded, 0) + " (这个重置: " + r.formatMoney(AM.MySharedData.totalMissionsSucceededThisReset, 0) + ") ");
         var D = Ext.getCmp("totalBulletsCollectedLabel");
-        D.setText("Bullets collected: " + r.formatMoney(AM.MySharedData.totalBulletsCollected, 0) + " (This reset: " + r.formatMoney(AM.MySharedData.totalBulletsCollectedThisReset, 0) + ") ");
+        D.setText("子弹收集: " + r.formatMoney(AM.MySharedData.totalBulletsCollected, 0) + " (这个重置: " + r.formatMoney(AM.MySharedData.totalBulletsCollectedThisReset, 0) + ") ");
         var z = Ext.getCmp("totalHonorEarnedLabel");
-        z.setText("Honor earned: " + r.formatMoney(AM.MySharedData.totalHonorEarned, 0) + " (This reset: " + r.formatMoney(AM.MySharedData.totalHonorEarnedThisReset, 0) + ") ");
+        z.setText("赚取荣誉: " + r.formatMoney(AM.MySharedData.totalHonorEarned, 0) + " (这个重置: " + r.formatMoney(AM.MySharedData.totalHonorEarnedThisReset, 0) + ") ");
         var B = r.calcMoneyPerClick();
         var u = Ext.getCmp("moneyPerClickLabel");
-        u.setText("($" + r.formatMoney(B, 0) + " per click)");
+        u.setText("($" + r.formatMoney(B, 0) + " 每次点击)");
         var C = Ext.getCmp("bulletFactoryTab");
         C.tab.hide();
         var E = Ext.getCmp("recruitTab");
@@ -56781,41 +56781,41 @@ Ext.define("Ext.layout.container.border.Region", {
         AM.MySharedData.autoFight = false;
         AM.MySharedData.amountOfBulletsWar = 0;
         var t = Ext.getCmp("currentReputationLabel");
-        t.setText("Current reputation: " + w.formatMoney(AM.MySharedData.currentReputation, 1));
+        t.setText("目前的声誉: " + w.formatMoney(AM.MySharedData.currentReputation, 1));
         var u = Ext.getCmp("moneyPerSecondsIncreaseButton");
-        u.setText("+2% $ps: " + w.formatMoney((AM.MySharedData.moneyPerSecondPoints + 1) * 5, 0) + " reputation");
+        u.setText("+2% $ps: " + w.formatMoney((AM.MySharedData.moneyPerSecondPoints + 1) * 5, 0) + " 声誉");
         var n = Ext.getCmp("moneyPerSecondsIncreaseLabel");
-        n.setText(" Total $ps increase: " + w.formatMoney(AM.MySharedData.moneyPerSecondPoints * 2, 0) + "%");
+        n.setText(" 总 $ps 增加: " + w.formatMoney(AM.MySharedData.moneyPerSecondPoints * 2, 0) + "%");
         var k = Ext.getCmp("experiencePerSecondsIncreaseButton");
-        k.setText("+1% experience: " + w.formatMoney((AM.MySharedData.experiencePerSecondPoints + 1) * 5, 0) + " reputation");
+        k.setText("+1% 经验: " + w.formatMoney((AM.MySharedData.experiencePerSecondPoints + 1) * 5, 0) + " 声誉");
         var b = Ext.getCmp("experiencePerSecondsIncreaseLabel");
-        b.setText(" Total experience increase: " + w.formatMoney(AM.MySharedData.experiencePerSecondPoints, 0) + "%");
+        b.setText(" 总经验增长: " + w.formatMoney(AM.MySharedData.experiencePerSecondPoints, 0) + "%");
         var i = Ext.getCmp("moneyPerMissionIncreaseButton");
-        i.setText("+5% mission rewards: " + w.formatMoney((AM.MySharedData.moneyPerMissionPoints + 1) * 5, 0) + " reputation");
+        i.setText("+5% 任务奖励: " + w.formatMoney((AM.MySharedData.moneyPerMissionPoints + 1) * 5, 0) + " 声誉");
         var o = Ext.getCmp("moneyPerMissionIncreaseLabel");
-        o.setText(" Total mission rewards increase: " + w.formatMoney(AM.MySharedData.moneyPerMissionPoints, 0) + "%");
+        o.setText(" 总任务奖励增加: " + w.formatMoney(AM.MySharedData.moneyPerMissionPoints, 0) + "%");
         var q = Ext.getCmp("missionAmountIncreaseButton");
-        q.setText("+1 maximum missions: " + w.formatMoney(Math.pow(10, (AM.MySharedData.missionAmountPoints + 1)) * 50, 0) + " reputation");
+        q.setText("+1 任务上限: " + w.formatMoney(Math.pow(10, (AM.MySharedData.missionAmountPoints + 1)) * 50, 0) + " 声誉");
         var g = Ext.getCmp("missionAmountIncreaseLabel");
-        g.setText(" Maximum missions: " + (AM.MySharedData.maxAmountOfMissions + AM.MySharedData.missionAmountPoints));
+        g.setText(" 任务上限: " + (AM.MySharedData.maxAmountOfMissions + AM.MySharedData.missionAmountPoints));
         var r = Ext.getCmp("missionSuccessIncreaseButton");
         if (AM.MySharedData.missionSuccessPoints <= 9) {
-            r.setText("+1% maximum success rate: " + w.formatMoney((AM.MySharedData.missionSuccessPoints + 1) * 100, 0) + " reputation")
+            r.setText("+1% 最大成功率: " + w.formatMoney((AM.MySharedData.missionSuccessPoints + 1) * 100, 0) + " 声誉")
         } else {
-            r.setText("Maximum success rate")
+            r.setText("最大成功率")
         }
         var d = Ext.getCmp("missionSuccessIncreaseLabel");
-        d.setText(" Maximum success rate: " + (80 + AM.MySharedData.missionSuccessPoints) + "%");
+        d.setText(" 最大成功率: " + (80 + AM.MySharedData.missionSuccessPoints) + "%");
         var h = Ext.getCmp("missionStartSuccessIncreaseButton");
         if (AM.MySharedData.missionStartSuccessPoints <= 19) {
-            h.setText("+1% base success rate: " + w.formatMoney((AM.MySharedData.missionStartSuccessPoints + 1) * 100, 0) + " reputation")
+            h.setText("+1% 基础成功率: " + w.formatMoney((AM.MySharedData.missionStartSuccessPoints + 1) * 100, 0) + " 声誉")
         } else {
-            h.setText("Maximum success rate")
+            h.setText("最大成功率")
         }
         var e = Ext.getCmp("missionStartSuccessIncreaseLabel");
-        e.setText(" Success rate: " + (50 + AM.MySharedData.missionStartSuccessPoints) + "%");
+        e.setText(" 成功率: " + (50 + AM.MySharedData.missionStartSuccessPoints) + "%");
         var l = Ext.getCmp("totalHonorLabel");
-        l.setText("Honor: " + w.formatMoney(AM.MySharedData.totalHonor, 0));
+        l.setText("荣誉: " + w.formatMoney(AM.MySharedData.totalHonor, 0));
         w.resetClick()
     },
     softResetClick: function (a, p) {
@@ -56855,8 +56855,8 @@ Ext.define("Ext.layout.container.border.Region", {
         t += l;
         var d = (t / 100) * (s / 10);
         t += d;
-        o.setText("<b>Are you sure you want to reset your game? </br>You will earn the following reputation:</br></br>", false);
-        u.setText("level: +" + x.formatMoney(w, 1) + " reputation</br>Recruits: +" + x.formatMoney(v, 1) + " reputation</br>Bullet factory: +" + x.formatMoney(j, 1) + " reputation</br>Factory workers: +" + x.formatMoney(h, 1) + " reputation</br>Achievement bonus: +" + x.formatMoney(d, 1) + " reputation</br>Collection bonus: +" + x.formatMoney(l, 1) + " reputation</br>------------------------------</br>Total: +" + x.formatMoney(t, 1) + " reputation</br></br></br>(You can spend your reputation points on the statistics tab!)", false);
+        o.setText("<b>你确定你想重置你的游戏吗？? </br>您将获得以下声誉:</br></br>", false);
+        u.setText("等级: +" + x.formatMoney(w, 1) + " 声誉</br>新兵: +" + x.formatMoney(v, 1) + " 声誉</br>子弹工厂: +" + x.formatMoney(j, 1) + " 声誉</br>工厂工人: +" + x.formatMoney(h, 1) + " 声誉</br>成就奖金: +" + x.formatMoney(d, 1) + " 声誉</br>收集奖金: +" + x.formatMoney(l, 1) + " 声誉</br>------------------------------</br>总共: +" + x.formatMoney(t, 1) + " 声誉</br></br></br>(您可以在统计信息选项卡上使用您的信誉点!)", false);
         g.show()
     },
     softResetTrueClick: function (a, d) {
@@ -56905,7 +56905,7 @@ Ext.define("Ext.layout.container.border.Region", {
             ga("send", "event", "button", "click", "Reset", p)
         }
         var r = Ext.getCmp("currentReputationLabel");
-        r.setText("Current reputation: " + t.formatMoney(AM.MySharedData.currentReputation), 1);
+        r.setText("目前的声誉: " + t.formatMoney(AM.MySharedData.currentReputation), 1);
         t.resetClick()
     },
     increaseMoneyPerSecondsClick: function (c, e) {
@@ -56915,11 +56915,11 @@ Ext.define("Ext.layout.container.border.Region", {
             var h = AM.MySharedData.moneyPerSecondPoints * 5;
             AM.MySharedData.currentReputation -= h;
             var a = Ext.getCmp("moneyPerSecondsIncreaseButton");
-            a.setText("+2% $ps: " + d.formatMoney((AM.MySharedData.moneyPerSecondPoints + 1) * 5, 0) + " reputation");
+            a.setText("+2% $ps: " + d.formatMoney((AM.MySharedData.moneyPerSecondPoints + 1) * 5, 0) + " 声誉");
             var g = Ext.getCmp("moneyPerSecondsIncreaseLabel");
-            g.setText(" Total $ps increase: " + d.formatMoney(AM.MySharedData.moneyPerSecondPoints * 2, 0) + "%");
+            g.setText(" 总 $ps 增加: " + d.formatMoney(AM.MySharedData.moneyPerSecondPoints * 2, 0) + "%");
             var b = Ext.getCmp("currentReputationLabel");
-            b.setText("Current reputation: " + d.formatMoney(AM.MySharedData.currentReputation), 1);
+            b.setText("目前的声誉: " + d.formatMoney(AM.MySharedData.currentReputation), 1);
             d.calcMoneyPerSec()
         }
     },
@@ -56930,11 +56930,11 @@ Ext.define("Ext.layout.container.border.Region", {
             var h = AM.MySharedData.experiencePerSecondPoints * 5;
             AM.MySharedData.currentReputation -= h;
             var d = Ext.getCmp("experiencePerSecondsIncreaseButton");
-            d.setText("+1% experience: " + e.formatMoney((AM.MySharedData.experiencePerSecondPoints + 1) * 5, 0) + " reputation");
+            d.setText("+1% 经验: " + e.formatMoney((AM.MySharedData.experiencePerSecondPoints + 1) * 5, 0) + " 声誉");
             var a = Ext.getCmp("experiencePerSecondsIncreaseLabel");
-            a.setText(" Total experience increase: " + e.formatMoney(AM.MySharedData.experiencePerSecondPoints, 0) + "%");
+            a.setText(" 总经验增加: " + e.formatMoney(AM.MySharedData.experiencePerSecondPoints, 0) + "%");
             var b = Ext.getCmp("currentReputationLabel");
-            b.setText("Current reputation: " + e.formatMoney(AM.MySharedData.currentReputation), 1)
+            b.setText("目前的声誉: " + e.formatMoney(AM.MySharedData.currentReputation), 1)
         }
     },
     increaseMoneyPerMissionClick: function (d, g) {
@@ -56944,11 +56944,11 @@ Ext.define("Ext.layout.container.border.Region", {
             var h = AM.MySharedData.moneyPerMissionPoints * 5;
             AM.MySharedData.currentReputation -= h;
             var c = Ext.getCmp("moneyPerMissionIncreaseButton");
-            c.setText("+5% mission rewards: " + e.formatMoney((AM.MySharedData.moneyPerMissionPoints + 1) * 5, 0) + " reputation");
+            c.setText("+5% 任务奖励: " + e.formatMoney((AM.MySharedData.moneyPerMissionPoints + 1) * 5, 0) + " 声誉");
             var b = Ext.getCmp("moneyPerMissionIncreaseLabel");
-            b.setText(" Total mission rewards increase: " + e.formatMoney(AM.MySharedData.moneyPerMissionPoints * 5, 0) + "%");
+            b.setText(" 总任务奖励增加: " + e.formatMoney(AM.MySharedData.moneyPerMissionPoints * 5, 0) + "%");
             var a = Ext.getCmp("currentReputationLabel");
-            a.setText("Current reputation: " + e.formatMoney(AM.MySharedData.currentReputation), 1)
+            a.setText("目前的声誉: " + e.formatMoney(AM.MySharedData.currentReputation), 1)
         }
     },
     increaseMissionAmountClick: function (d, g) {
@@ -56958,11 +56958,11 @@ Ext.define("Ext.layout.container.border.Region", {
             var h = Math.pow(10, (AM.MySharedData.missionAmountPoints)) * 50;
             AM.MySharedData.currentReputation -= h;
             var a = Ext.getCmp("missionAmountIncreaseButton");
-            a.setText("+1 maximum missions: " + e.formatMoney(Math.pow(10, (AM.MySharedData.missionAmountPoints + 1)) * 50, 0) + " reputation");
+            a.setText("+1 任务最大上限: " + e.formatMoney(Math.pow(10, (AM.MySharedData.missionAmountPoints + 1)) * 50, 0) + " 声誉");
             var b = Ext.getCmp("missionAmountIncreaseLabel");
-            b.setText(" Maximum missions: " + (AM.MySharedData.maxAmountOfMissions + AM.MySharedData.missionAmountPoints));
+            b.setText(" 任务最大上限: " + (AM.MySharedData.maxAmountOfMissions + AM.MySharedData.missionAmountPoints));
             var c = Ext.getCmp("currentReputationLabel");
-            c.setText("Current reputation: " + e.formatMoney(AM.MySharedData.currentReputation), 1)
+            c.setText("目前的声誉: " + e.formatMoney(AM.MySharedData.currentReputation), 1)
         }
     },
     increaseMissionSuccessClick: function (d, g) {
@@ -56973,14 +56973,14 @@ Ext.define("Ext.layout.container.border.Region", {
             AM.MySharedData.currentReputation -= h;
             var b = Ext.getCmp("missionSuccessIncreaseButton");
             if (AM.MySharedData.missionSuccessPoints <= 9) {
-                b.setText("+1% maximum success rate: " + e.formatMoney((AM.MySharedData.missionSuccessPoints + 1) * 100, 0) + " reputation")
+                b.setText("+1% 最大成功率: " + e.formatMoney((AM.MySharedData.missionSuccessPoints + 1) * 100, 0) + " 声誉")
             } else {
-                b.setText("Maximum success rate")
+                b.setText("最大成功率")
             }
             var a = Ext.getCmp("missionSuccessIncreaseLabel");
-            a.setText(" Maximum success rate: " + (80 + AM.MySharedData.missionSuccessPoints) + "%");
+            a.setText(" 最大成功率: " + (80 + AM.MySharedData.missionSuccessPoints) + "%");
             var c = Ext.getCmp("currentReputationLabel");
-            c.setText("Current reputation: " + e.formatMoney(AM.MySharedData.currentReputation), 1)
+            c.setText("目前的声誉: " + e.formatMoney(AM.MySharedData.currentReputation), 1)
         }
     },
     increaseMissionStartSuccessClick: function (d, b) {
@@ -56991,14 +56991,14 @@ Ext.define("Ext.layout.container.border.Region", {
             AM.MySharedData.currentReputation -= a;
             var h = Ext.getCmp("missionStartSuccessIncreaseButton");
             if (AM.MySharedData.missionStartSuccessPoints <= 9) {
-                h.setText("+1% base success rate: " + g.formatMoney((AM.MySharedData.missionStartSuccessPoints + 1) * 100, 0) + " reputation")
+                h.setText("+1% 基础成功率: " + g.formatMoney((AM.MySharedData.missionStartSuccessPoints + 1) * 100, 0) + " 声誉")
             } else {
-                h.setText("Maximum success rate")
+                h.setText("最大成功率")
             }
             var c = Ext.getCmp("missionStartSuccessIncreaseLabel");
-            c.setText(" Success rate: " + (50 + AM.MySharedData.missionStartSuccessPoints) + "%");
+            c.setText(" 成功率: " + (50 + AM.MySharedData.missionStartSuccessPoints) + "%");
             var i = Ext.getCmp("currentReputationLabel");
-            i.setText("Current reputation: " + g.formatMoney(AM.MySharedData.currentReputation), 1);
+            i.setText("目前的声誉: " + g.formatMoney(AM.MySharedData.currentReputation), 1);
             var e = Ext.getCmp("missionOverview");
             var j = e.getStore();
             j.each(function (l, k) {
@@ -57030,7 +57030,7 @@ Ext.define("Ext.layout.container.border.Region", {
                 });
                 AM.MySharedData.totalBullets -= c.data.Bullets;
                 var b = Ext.getCmp("totalBulletsLabel");
-                b.setText("Bullets: " + l.formatMoney(AM.MySharedData.totalBullets, 0))
+                b.setText("子弹: " + l.formatMoney(AM.MySharedData.totalBullets, 0))
             }
         }
         var j = Ext.getCmp("missionOverview");
@@ -57263,7 +57263,7 @@ Ext.define("Ext.layout.container.border.Region", {
                     }
                 });
                 n.refresh();
-                m.setTitle("Mission achievements " + a + "/" + i + "  (" + x + "/" + g + " points)")
+                m.setTitle("任务成就 " + a + "/" + i + "  (" + x + "/" + g + " 点)")
             }
             var e = z.data.Experience * (AM.MySharedData.experiencePerSecondPoints / 100);
             var H = ((z.data.Experience + e) / 100) * AM.MySharedData.collectionBonusExperience;
@@ -57273,7 +57273,7 @@ Ext.define("Ext.layout.container.border.Region", {
             AM.MySharedData.totalMissionsSucceeded++;
             AM.MySharedData.totalMissionsSucceededThisReset++;
             var y = Ext.getCmp("totalMissionsSucceededLabel");
-            y.setText("Missions succeeded: " + k.formatMoney(AM.MySharedData.totalMissionsSucceeded, 0) + " (This reset: " + k.formatMoney(AM.MySharedData.totalMissionsSucceededThisReset, 0) + ") ");
+            y.setText("任务成功: " + k.formatMoney(AM.MySharedData.totalMissionsSucceeded, 0) + " (这个重置: " + k.formatMoney(AM.MySharedData.totalMissionsSucceededThisReset, 0) + ") ");
             var K = Ext.getCmp("generalAchievementsPanel");
             var q = Ext.getCmp("GeneralAchievementsOverview");
             var I = q.getStore();
@@ -57295,7 +57295,7 @@ Ext.define("Ext.layout.container.border.Region", {
                 }
             });
             q.refresh();
-            K.setTitle("General achievements " + a + "/" + i + "  (" + x + "/" + g + " points)")
+            K.setTitle("一般成就 " + a + "/" + i + "  (" + x + "/" + g + " 点)")
         }
         var p = Ext.getCmp("upgradeOverview");
         p.refresh();
@@ -57343,9 +57343,9 @@ Ext.define("Ext.layout.container.border.Region", {
         }
         if (c.data.Chance >= e) {
             j = true;
-            u.setText("Mission Succeeded");
+            u.setText("任务成功");
             u.el.replaceCls("missionResultLabelFailed", "missionResultLabelSucceeded");
-            w.setText("Rewards:");
+            w.setText("奖励:");
             var h = Math.floor((Math.random() * c.data.MaxMoney) + c.data.MinMoney);
             if (c.data.NameMission == "Pick up change") {
                 h *= AM.MySharedData.currentLevel
@@ -57356,20 +57356,20 @@ Ext.define("Ext.layout.container.border.Region", {
             AM.MySharedData.totalMoneyMadeWithMissions += h;
             AM.MySharedData.totalMoneyMadeWithMissionsThisReset += h;
             var t = Ext.getCmp("totalMoneyMadeWithMissionsLabel");
-            t.setText("Money made with missions: $" + x.formatMoney(AM.MySharedData.totalMoneyMadeWithMissions, 0) + " (This reset: $" + x.formatMoney(AM.MySharedData.totalMoneyMadeWithMissionsThisReset, 0) + ") ");
+            t.setText("任务得到金钱: $" + x.formatMoney(AM.MySharedData.totalMoneyMadeWithMissions, 0) + " (这个重置: $" + x.formatMoney(AM.MySharedData.totalMoneyMadeWithMissionsThisReset, 0) + ") ");
             if (c.data.NameMission == "Pick up change") {
                 AM.MySharedData.totalMoneyPickedUp += h;
                 AM.MySharedData.totalMoneyPickedUpThisReset += h;
                 var d = Ext.getCmp("totalMoneyPickedUpLabel");
-                d.setText("Money picked up: $" + x.formatMoney(AM.MySharedData.totalMoneyPickedUp, 0) + " (This reset: $" + x.formatMoney(AM.MySharedData.totalMoneyPickedUpThisReset, 0) + ") ")
+                d.setText("捡起钱: $" + x.formatMoney(AM.MySharedData.totalMoneyPickedUp, 0) + " (这个重置: $" + x.formatMoney(AM.MySharedData.totalMoneyPickedUpThisReset, 0) + ") ")
             }
             AM.MySharedData.money += h;
             var i = Ext.getCmp("clickLabel");
             i.setText("$" + x.formatMoney(Math.floor(AM.MySharedData.money * 1) / 1), 0)
         } else {
-            u.setText("Mission Failed");
+            u.setText("任务失败");
             u.el.replaceCls("missionResultLabelSucceeded", "missionResultLabelFailed");
-            w.setText("Recruits arrested:");
+            w.setText("新兵被捕:");
             a.setText("");
             if (Math.random() > 0.4) {
                 var p = 15;
@@ -57454,7 +57454,7 @@ Ext.define("Ext.layout.container.border.Region", {
             if (s.data.Class == "money") {
                 var w = y.calcMoneyPerClick();
                 var t = Ext.getCmp("moneyPerClickLabel");
-                t.setText("($" + w + " per click)")
+                t.setText("($" + w + " 每次点击)")
             }
             var d = Ext.getCmp("upgradeBoughtOverview");
             d.refresh();
@@ -57511,13 +57511,13 @@ Ext.define("Ext.layout.container.border.Region", {
                 }
             }
         });
-        d.setTitle("Collection achievements " + i + "/" + a + "  (" + h + "/" + e + " points)");
+        d.setTitle("收集成就 " + i + "/" + a + "  (" + h + "/" + e + " 点)");
         AM.MySharedData.collectionBonusExperience *= 5;
         AM.MySharedData.collectionBonusReputation *= 5;
         paintingsCurrentCollectionRewardLabel = Ext.getCmp("paintingsCurrentCollectionRewardLabel");
         carsCurrentCollectionRewardLabel = Ext.getCmp("carsCurrentCollectionRewardLabel");
-        paintingsCurrentCollectionRewardLabel.setText("(Current bonus = " + AM.MySharedData.collectionBonusReputation + "%)");
-        carsCurrentCollectionRewardLabel.setText("(Current bonus = " + AM.MySharedData.collectionBonusExperience + "%)")
+        paintingsCurrentCollectionRewardLabel.setText("(目前的奖金 = " + AM.MySharedData.collectionBonusReputation + "%)");
+        carsCurrentCollectionRewardLabel.setText("(目前的奖金 = " + AM.MySharedData.collectionBonusExperience + "%)")
     },
     getRarity: function () {
         var a = Math.random() * 100;
@@ -57558,9 +57558,9 @@ Ext.define("Ext.layout.container.border.Region", {
             AM.MySharedData.totalHonor -= (AM.MySharedData.landPrice * c);
             AM.MySharedData.land += c;
             var a = Ext.getCmp("totalHonorLabel");
-            a.setText("Honor: " + d.formatMoney(AM.MySharedData.totalHonor, 0));
+            a.setText("荣誉: " + d.formatMoney(AM.MySharedData.totalHonor, 0));
             var b = Ext.getCmp("freeLandLabel");
-            b.setText("Free land: " + d.formatMoney(AM.MySharedData.land, 0))
+            b.setText("空闲土地: " + d.formatMoney(AM.MySharedData.land, 0))
         }
     },
     buyBuilderClick: function (b, a, h, c, i, d) {
@@ -57599,11 +57599,11 @@ Ext.define("Ext.layout.container.border.Region", {
     buyBuilder: function () {
         var e = this;
         var c = Ext.getCmp("totalHonorLabel");
-        c.setText("Honor: " + e.formatMoney(AM.MySharedData.totalHonor, 0));
+        c.setText("荣誉: " + e.formatMoney(AM.MySharedData.totalHonor, 0));
         var d = Ext.getCmp("employedBuildersLabel");
-        d.setText("Employed: " + e.formatMoney(AM.MySharedData.builders, 0));
+        d.setText("就业: " + e.formatMoney(AM.MySharedData.builders, 0));
         var b = Ext.getCmp("buildersPriceLabel");
-        b.setText("Price: " + e.formatMoney(AM.MySharedData.buildersPrice, 0));
+        b.setText("价格: " + e.formatMoney(AM.MySharedData.buildersPrice, 0));
         var a = Ext.getCmp("buildingOverview");
         a.refresh()
     },
@@ -57620,7 +57620,7 @@ Ext.define("Ext.layout.container.border.Region", {
                 var d = Ext.getCmp("queueLabel1");
                 d.setText(j.secondstotime(AM.MySharedData.queueDurationBuilding1));
                 var b = Ext.getCmp("freeLandLabel");
-                b.setText("Free land: " + j.formatMoney(AM.MySharedData.land, 0));
+                b.setText("空闲土地: " + j.formatMoney(AM.MySharedData.land, 0));
                 c.data.Price *= 1.8;
                 c.data.Duration += 900;
                 l.refresh()
@@ -57637,13 +57637,13 @@ Ext.define("Ext.layout.container.border.Region", {
         var d = this;
         var g = Ext.getCmp(a.data.NameBuilding + " Bonus");
         var c = Ext.getCmp(a.data.NameBuilding + " Level");
-        c.setText("Level: " + a.data.Level);
+        c.setText("等级: " + a.data.Level);
         if (a.data.NameBuilding == "Head Quarters") {
-            g.setText("Bonus: " + a.data.Level + " experience per second")
+            g.setText("奖金: " + a.data.Level + " 经验每秒")
         }
         if (a.data.NameBuilding == "Garage") {
             var e = 2500000000 * a.data.Level;
-            g.setText("Bonus: Sell your excess cars for $" + d.formatMoney(e) + " each");
+            g.setText("奖金: 出售多余的车 $" + d.formatMoney(e) + " 每个");
             var b = Ext.getCmp("garageOverview");
             b.refresh()
         }
@@ -57674,7 +57674,7 @@ Ext.define("Ext.layout.container.border.Region", {
         var a = Ext.getCmp("currentLevelLabel");
         var e = Ext.getCmp("levelBar");
         var b = AM.MySharedData.currentLevelExp / AM.MySharedData.levelExp;
-        a.setText("Level: " + AM.MySharedData.currentLevel);
+        a.setText("等级: " + AM.MySharedData.currentLevel);
         c.setText(d.formatMoney(AM.MySharedData.currentLevelExp, 0) + " / " + d.formatMoney(AM.MySharedData.levelExp, 0));
         e.updateProgress(b)
     },
@@ -58283,7 +58283,7 @@ Ext.define("Ext.layout.container.border.Region", {
         PictureReward: "resources/images/reward10.png",
         PictureRewardUncompleted: "resources/images/reward10_uncompleted.png"
     }, {
-        NameAchievement: "Beat up random dude I",
+        NameAchievement: "击败了随机花花公子 I",
         Class: "Missions",
         AchievementType: "Beat up random dude",
         Amount: 1,
@@ -58295,7 +58295,7 @@ Ext.define("Ext.layout.container.border.Region", {
         PictureReward: "resources/images/reward1.png",
         PictureRewardUncompleted: "resources/images/reward1_uncompleted.png"
     }, {
-        NameAchievement: "Beat up random dude II",
+        NameAchievement: "击败了随机花花公子 II",
         Class: "Missions",
         AchievementType: "Beat up random dude",
         Amount: 25,
@@ -58307,7 +58307,7 @@ Ext.define("Ext.layout.container.border.Region", {
         PictureReward: "resources/images/reward3.png",
         PictureRewardUncompleted: "resources/images/reward3_uncompleted.png"
     }, {
-        NameAchievement: "Beat up random dude III",
+        NameAchievement: "击败了随机花花公子 III",
         Class: "Missions",
         AchievementType: "Beat up random dude",
         Amount: 100,
@@ -60125,7 +60125,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Bullets: 5,
         Level: 12,
         Chance: 50,
-        SentencePartOne: 'A couple more shops under your "protection", shop owners pay you $',
+        SentencePartOne: '在你的“保护”下，多一些商店，店主付给你钱 $',
         SentencePartTwo: "",
         MinMoney: 20000,
         MaxMoney: 80000,
@@ -60150,7 +60150,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Bullets: 15,
         Level: 15,
         Chance: 50,
-        SentencePartOne: "Some cops gladly give out information for some quality time with 13 hookers. Your affected business partners reward you with $",
+        SentencePartOne: "一些警察高兴地与13名妓女分享了一段时间的信息。 受影响的商业伙伴会奖励你 $",
         SentencePartTwo: "",
         MinMoney: 100000,
         MaxMoney: 300000,
@@ -60752,7 +60752,7 @@ Ext.define("Ext.layout.container.border.Region", {
         type: "string"
     }],
     data: [{
-        NameUpgrade: "Beat up random dude I",
+        NameUpgrade: "击败了随机花花公子 I",
         Price: 150,
         Picture: "resources/images/mission_beatUpRandomDude.png",
         PictureUncompleted: "resources/images/mission_busy_beatUpRandomDude.png",
@@ -61192,7 +61192,7 @@ Ext.define("Ext.layout.container.border.Region", {
                 fieldLabel: "",
                 defaultType: "checkboxfield",
                 items: [{
-                    boxLabel: "Only show uncompleted achievements",
+                    boxLabel: "只显示未完成的成就",
                     inputValue: "1",
                     id: "achievementsCheckbox",
                     cls: "achievementsCheckbox"
@@ -61394,17 +61394,17 @@ Ext.define("Ext.layout.container.border.Region", {
                 xtype: "label",
                 id: "carsCollectionLabel",
                 cls: "CollectionTitleLabel",
-                text: "Car collection"
+                text: "汽车收集"
             }, {
                 xtype: "label",
                 id: "carsCollectionRewardLabel",
                 cls: "CollectionRewardLabel",
-                text: "+5% Experience for each full collection"
+                text: "每个完整的收集 +5% 经验"
             }, {
                 xtype: "label",
                 id: "carsCurrentCollectionRewardLabel",
                 cls: "CurrentCollectionRewardLabel",
-                text: "(Current bonus = 0%)"
+                text: "(目前的奖金 = 0%)"
             }, {
                 xtype: "container",
                 cls: "collectionsContainer",
@@ -61422,17 +61422,17 @@ Ext.define("Ext.layout.container.border.Region", {
                 xtype: "label",
                 id: "paintingCollectionLabel",
                 cls: "CollectionTitleLabel",
-                text: "Painting collection"
+                text: "书画收藏"
             }, {
                 xtype: "label",
                 id: "paintingCollectionRewardLabel",
                 cls: "CollectionRewardLabel",
-                text: "+5% Reputation for each full collection"
+                text: "每个完整的收集 +5% 荣誉"
             }, {
                 xtype: "label",
                 id: "paintingsCurrentCollectionRewardLabel",
                 cls: "CurrentCollectionRewardLabel",
-                text: "(Current bonus = 0%)"
+                text: "(当前奖金 = 0%)"
             }, {
                 xtype: "container",
                 cls: "collectionsContainer",
@@ -61450,7 +61450,7 @@ Ext.define("Ext.layout.container.border.Region", {
                 xtype: "label",
                 id: "meleeWeaponsCollectionLabel",
                 cls: "CollectionTitleLabel",
-                text: "Melee weapon collection"
+                text: "近战武器收集"
             }, {
                 xtype: "label",
                 id: "meleeWeaponsCollectionRewardLabel",
@@ -61473,7 +61473,7 @@ Ext.define("Ext.layout.container.border.Region", {
                 xtype: "label",
                 id: "gunsCollectionLabel",
                 cls: "CollectionTitleLabel",
-                text: "Gun collection"
+                text: "枪支收藏"
             }, {
                 xtype: "label",
                 id: "gunsCollectionRewardLabel",
@@ -61529,7 +61529,7 @@ Ext.define("Ext.layout.container.border.Region", {
                             cls: "lawyerTitleLabel",
                             id: "lawyerTitleLabel",
                             hidden: true,
-                            text: "Lawyer"
+                            text: "律师"
                         }, {
                             xtype: "container",
                             cls: "lawyerInsideContainer",
@@ -61552,18 +61552,18 @@ Ext.define("Ext.layout.container.border.Region", {
                             cls: "lawyerNameLabel",
                             id: "lawyerNameLabel",
                             hidden: true,
-                            text: "Student"
+                            text: "学生"
                         }]
                     }, {
                         xtype: "button",
-                        text: "Activate laywer",
+                        text: "激活律师",
                         cls: "activateLawyerButton",
                         id: "activateLawyerButton",
                         action: "activateLawyer",
                         hidden: true
                     }, {
                         xtype: "button",
-                        text: "Hire better lawyer",
+                        text: "雇用更好的律师",
                         cls: "hireLawyerButton",
                         id: "hireLawyerButton",
                         hidden: true,
@@ -61580,7 +61580,7 @@ Ext.define("Ext.layout.container.border.Region", {
                         store: "Recruits",
                         itemSelector: "div.recruit",
                         singleSelect: true,
-                        tpl: new Ext.XTemplate('<tpl for=".">', '<tpl if="AmountJailed &gt; 0">', '<div class="recruit">', '<div class="recruitLeft">', '<img src="{PictureJailed}", class="recruitPicture">', "</div>", '<div class="recruitRight">', '<p class="nameRecruit">{NameRecruit}</p>', "<p>In jail: {AmountJailed:this.formatMoney}</p>", "<p>Bars Strength: {[Math.round(100-(values.CurrentBusts/values.TotalBusts*100)/1)]}%</p>", "<p>Days left: {CurrentDays}</p>", "<tpl if=\"[AM.MySharedData.laywerActiveBool] == 'false'\">", '<button type="button", class="recruitButton", id="bustOutButton">Bust out</button>', "</tpl>", "</div>", "</div>", "</tpl>", "</tpl>", {
+                        tpl: new Ext.XTemplate('<tpl for=".">', '<tpl if="AmountJailed &gt; 0">', '<div class="recruit">', '<div class="recruitLeft">', '<img src="{PictureJailed}", class="recruitPicture">', "</div>", '<div class="recruitRight">', '<p class="nameRecruit">{NameRecruit}</p>', "<p>在监狱里: {AmountJailed:this.formatMoney}</p>", "<p>酒吧力量: {[Math.round(100-(values.CurrentBusts/values.TotalBusts*100)/1)]}%</p>", "<p>天数声誉: {CurrentDays}</p>", "<tpl if=\"[AM.MySharedData.laywerActiveBool] == 'false'\">", '<button type="button", class="recruitButton", id="bustOutButton">出局</button>', "</tpl>", "</div>", "</div>", "</tpl>", "</tpl>", {
                             formatMoney: function (e) {
                                 var o = e;
                                 var m = 0;
@@ -61619,7 +61619,7 @@ Ext.define("Ext.layout.container.border.Region", {
                     store: "Missions",
                     itemSelector: "div.mission",
                     singleSelect: true,
-                    tpl: new Ext.XTemplate('<tpl for=".">', '<tpl if="Active == true">', '<div data-qtip="This mission has a {Chance}% success rate! <br> Do more missions to make your success rate go up." class="mission">', '<div class="missionLeft">', '<tpl if="RemainingSeconds &gt; 0">', '<img src="{PictureBusy}", class="missionPicture">', "<tpl else>", '<img src="{Picture}", class="missionPicture">', "</tpl>", "</div>", '<div class="missionConditions">', '<tpl if="RemainingSeconds &gt; 0">', '<p class="nameMissionBusy">{NameMission} ({Completed})</p>', '<div class="missionConditionGainsBusy">&nbsp;&nbsp;Success rate: {Chance}%</div>', '<div class="missionConditionGainsBusy">&nbsp;&nbsp;Reward: {Experience} Experience</div>', "<tpl else>", '<p class="nameMission">{NameMission} ({Completed})</p>', '<div class="missionConditionGains">&nbsp;&nbsp;Success rate: {Chance}%</div>', '<div class="missionConditionGains">&nbsp;&nbsp;Reward: {Experience} Experience</div>', "</tpl>", '<tpl if="Thug &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Thug').data.Amount] &gt;= Thug\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;Thugs: {Thug}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;Thugs: {Thug}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Hooker &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Hooker').data.Amount] &gt;= Hooker\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;Hookers: {Hooker}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;Hookers: {Hooker}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Thief &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Thief').data.Amount] &gt;= Thief\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;Thieves: {Thief}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;Thieves: {Thief}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Associate &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Associate').data.Amount] &gt;= Associate\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;Associates: {Associate}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;Associates: {Associate}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Soldier &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Soldier').data.Amount] &gt;= Soldier\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;Soldiers: {Soldier}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;Soldiers: {Soldier}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Caporegime &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Caporegime').data.Amount] &gt;=Caporegime\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;Caporegimes: {Caporegime}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;Caporegimes: {Caporegime}</div></ br>', "</tpl>", "</tpl>", '<tpl if="StreetBoss &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'StreetBoss').data.Amount] &gt;= StreetBoss\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;StreetBosses: {StreetBoss}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;StreetBosses: {StreetBoss}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Consigliere &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Consigliere').data.Amount] &gt;= Consigliere\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;Consiglieres: {Consigliere}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;Consiglieres: {Consigliere}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Underboss &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Underboss').data.Amount] &gt;= Underboss\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;Underbosses: {Underboss}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;Underbosses: {Underboss}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Bullets &gt; 0">', '<tpl if="[AM.MySharedData.totalBullets] &gt;= Bullets">', '<div class="missionConditionPassed"> &nbsp;&nbsp;Bullets: {Bullets}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;Bullets: {Bullets:this.formatMoney}</div></ br>', "</tpl>", "</tpl>", "<tpl if=\"NameMission == 'Pick up change'\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;Does not take up a mission slot</div> </ br>', "</tpl>", "</div>", "</div>", "</tpl>", "</tpl>", {
+                    tpl: new Ext.XTemplate('<tpl for=".">', '<tpl if="Active == true">', '<div data-qtip="这个任务有一个 {Chance}% 成功率! <br> 做更多的任务，使您的成功率上升." class="mission">', '<div class="missionLeft">', '<tpl if="RemainingSeconds &gt; 0">', '<img src="{PictureBusy}", class="missionPicture">', "<tpl else>", '<img src="{Picture}", class="missionPicture">', "</tpl>", "</div>", '<div class="missionConditions">', '<tpl if="RemainingSeconds &gt; 0">', '<p class="nameMissionBusy">{NameMission} ({Completed})</p>', '<div class="missionConditionGainsBusy">&nbsp;&nbsp;成功率: {Chance}%</div>', '<div class="missionConditionGainsBusy">&nbsp;&nbsp;奖励: {Experience} Experience</div>', "<tpl else>", '<p class="nameMission">{NameMission} ({Completed})</p>', '<div class="missionConditionGains">&nbsp;&nbsp;成功率: {Chance}%</div>', '<div class="missionConditionGains">&nbsp;&nbsp;奖励: {Experience} Experience</div>', "</tpl>", '<tpl if="Thug &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Thug').data.Amount] &gt;= Thug\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;Thugs: {Thug}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;打手: {Thug}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Hooker &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Hooker').data.Amount] &gt;= Hooker\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;妓女: {Hooker}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;妓女: {Hooker}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Thief &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Thief').data.Amount] &gt;= Thief\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;盗贼: {Thief}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;盗贼: {Thief}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Associate &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Associate').data.Amount] &gt;= Associate\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;协会: {Associate}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;协会: {Associate}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Soldier &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Soldier').data.Amount] &gt;= Soldier\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;士兵: {Soldier}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;士兵: {Soldier}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Caporegime &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Caporegime').data.Amount] &gt;=Caporegime\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;Caporegimes: {Caporegime}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;Caporegimes: {Caporegime}</div></ br>', "</tpl>", "</tpl>", '<tpl if="StreetBoss &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'StreetBoss').data.Amount] &gt;= StreetBoss\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;街头老大: {StreetBoss}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;街头老大: {StreetBoss}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Consigliere &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Consigliere').data.Amount] &gt;= Consigliere\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;军师: {Consigliere}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;军师: {Consigliere}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Underboss &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Underboss').data.Amount] &gt;= Underboss\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;幕后老板: {Underboss}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;幕后老板: {Underboss}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Bullets &gt; 0">', '<tpl if="[AM.MySharedData.totalBullets] &gt;= Bullets">', '<div class="missionConditionPassed"> &nbsp;&nbsp;子弹: {Bullets}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;子弹: {Bullets:this.formatMoney}</div></ br>', "</tpl>", "</tpl>", "<tpl if=\"NameMission == 'Pick up change'\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;不占用任务插槽</div> </ br>', "</tpl>", "</div>", "</div>", "</tpl>", "</tpl>", {
                         formatMoney: function (e) {
                             var o = e;
                             var m = 0;
@@ -61782,7 +61782,7 @@ Ext.define("Ext.layout.container.border.Region", {
                 xtype: "label",
                 cls: "thanksLabel",
                 region: "south",
-                html: 'Thanks to <A HREF="http://orteil.dashnet.org/cookieclicker/">点击饼干</A> and <A HREF="http://www.reddit.com/r/incremental_games/">/r/incremental_games</A> for introducing me to the genre and wasting all my time.'
+                html: '欢迎去 <A HREF="http://orteil.dashnet.org/cookieclicker/">点击饼干</A> 和 <A HREF="http://www.reddit.com/r/incremental_games/">/r/incremental_games</A> 把我介绍给这个流派，浪费我所有的时间.'
             }]
         });
         a.callParent()
@@ -61812,10 +61812,10 @@ Ext.define("Ext.layout.container.border.Region", {
                 cls: "softResetMessageLabel"
             }],
             buttons: [{
-                text: "Reset",
+                text: "重置",
                 action: "softResetTrue"
             }, {
-                text: "Cancel",
+                text: "取消",
                 id: "softResetCancelButton",
                 handler: function () {
                     a.close()
@@ -61843,7 +61843,7 @@ Ext.define("Ext.layout.container.border.Region", {
             items: [{
                 xtype: "label",
                 cls: "statisticsTitleLabel",
-                text: "General"
+                text: "一般"
             }, {
                 xtype: "container",
                 cls: "generalContainer",
@@ -61854,47 +61854,47 @@ Ext.define("Ext.layout.container.border.Region", {
                     xtype: "label",
                     id: "totalMoneyEarnedLabel",
                     cls: "totalMoneyEarnedLabel",
-                    text: "Money earned with recruits: $0 (This reset: $0)"
+                    text: "用新兵赚的钱: $0 (这个重置: $0)"
                 }, {
                     xtype: "label",
                     id: "totalMoneyMadeWithMissionsLabel",
                     cls: "totalMoneyMadeWithMissionsLabel",
-                    text: "Money made with missions: $0 (This reset: $0)"
+                    text: "任务赚的钱: $0 (这个重置: $0)"
                 }, {
                     xtype: "label",
                     id: "totalMoneyPickedUpLabel",
                     cls: "totalMoneyPickedUpLabel",
-                    text: "Money picked up: $0 (This reset: $0)"
+                    text: "捡到的钱: $0 (这个重置: $0)"
                 }, {
                     xtype: "label",
                     id: "totalMissionsSucceededLabel",
                     cls: "totalMissionsSucceededLabel",
-                    text: "Missions succeeded: 0 (This reset: 0)"
+                    text: "任务成功: 0 (这个重置: 0)"
                 }, {
                     xtype: "label",
                     id: "totalBulletsCollectedLabel",
                     cls: "totalBulletsCollectedLabel",
-                    text: "Bullets collected: 0 (This reset: 0)"
+                    text: "子弹收集: 0 (这个重置: 0)"
                 }, {
                     xtype: "label",
                     id: "totalRecruitsBustedOutLabel",
                     cls: "totalRecruitsBustedOutLabel",
-                    text: "Recruits busted out: 0 (This reset: 0)"
+                    text: "新兵出局: 0 (这个重置: 0)"
                 }, {
                     xtype: "label",
                     id: "totalRecruitsReleasedLabel",
                     cls: "totalRecruitsReleasedLabel",
-                    text: "Recruits released: 0 (This reset: 0)"
+                    text: "新兵释放: 0 (这个重置: 0)"
                 }, {
                     xtype: "label",
                     id: "totalHonorEarnedLabel",
                     cls: "totalHonorEarnedLabel",
-                    text: "Honor earned: 0 (This reset: 0)"
+                    text: "声誉获得: 0 (这个重置: 0)"
                 }]
             }, {
                 xtype: "label",
                 cls: "statisticsTitleLabel",
-                text: "Reputation"
+                text: "声誉"
             }, {
                 xtype: "container",
                 cls: "generalContainer",
@@ -61905,12 +61905,12 @@ Ext.define("Ext.layout.container.border.Region", {
                     xtype: "label",
                     id: "reputationInfoLabel",
                     cls: "reputationInfoLabel",
-                    text: "(You can earn reputation by soft resetting your game!)"
+                    text: "(您可以通过软重置您的游戏来获得声望!)"
                 }, {
                     xtype: "label",
                     id: "currentReputationLabel",
                     cls: "currentReputationLabel",
-                    text: "Current reputation: 268"
+                    text: "目前的声誉: 268"
                 }, {
                     xtype: "container",
                     cls: "reputationContainer",
@@ -62005,7 +62005,7 @@ Ext.define("Ext.layout.container.border.Region", {
             }, {
                 xtype: "label",
                 cls: "upgradesTitleLabel",
-                text: "Upgrades"
+                text: "升级"
             }, {
                 xtype: "container",
                 cls: "generalContainer",
@@ -62066,7 +62066,7 @@ Ext.define("Ext.layout.container.border.Region", {
                         xtype: "label",
                         id: "currentLevelLabel",
                         cls: "currentLevelLabel",
-                        text: "Level: 1",
+                        text: "等级: 1",
                         autoEl: {
                             "data-qtip": "Do mission to gain experience! <br> New upgrades will unlock when you level up."
                         }
@@ -62139,7 +62139,7 @@ Ext.define("Ext.layout.container.border.Region", {
                         itemId: "collectGoldButton",
                         cls: "collectGoldButton",
                         action: "click",
-                        text: "Collect gold",
+                        text: "收集黄金",
                         hidden: true
                     }]
                 }, {
@@ -62153,12 +62153,12 @@ Ext.define("Ext.layout.container.border.Region", {
                         xtype: "label",
                         id: "totalBulletsLabel",
                         cls: "totalBulletsLabel",
-                        text: "Bullets: 0"
+                        text: "子弹: 0"
                     }, {
                         xtype: "label",
                         id: "totalHonorLabel",
                         cls: "totalHonorLabel",
-                        text: "Honor: 0"
+                        text: "荣誉: 0"
                     }]
                 }]
             }]
@@ -62205,7 +62205,7 @@ Ext.define("Ext.layout.container.border.Region", {
                             xtype: "label",
                             cls: "queueLabel",
                             id: "queueLabel1",
-                            text: "Ready"
+                            text: "准备"
                         }, {
                             xtype: "image",
                             cls: "queueImage",
@@ -62222,7 +62222,7 @@ Ext.define("Ext.layout.container.border.Region", {
                         items: [{
                             xtype: "label",
                             cls: "queueLabel",
-                            text: "Ready"
+                            text: "准备"
                         }, {
                             xtype: "image",
                             cls: "queueImage",
@@ -62238,7 +62238,7 @@ Ext.define("Ext.layout.container.border.Region", {
                         items: [{
                             xtype: "label",
                             cls: "queueLabel",
-                            text: "Ready"
+                            text: "准备"
                         }, {
                             xtype: "image",
                             cls: "queueImage",
@@ -62254,7 +62254,7 @@ Ext.define("Ext.layout.container.border.Region", {
                         items: [{
                             xtype: "label",
                             cls: "queueLabel",
-                            text: "Ready"
+                            text: "准备"
                         }, {
                             xtype: "image",
                             cls: "queueImage",
@@ -62270,7 +62270,7 @@ Ext.define("Ext.layout.container.border.Region", {
                         items: [{
                             xtype: "label",
                             cls: "queueLabel",
-                            text: "Ready"
+                            text: "准备"
                         }, {
                             xtype: "image",
                             cls: "queueImage",
@@ -62296,16 +62296,16 @@ Ext.define("Ext.layout.container.border.Region", {
                         items: [{
                             xtype: "label",
                             cls: "landTitleLabel",
-                            text: "Land"
+                            text: "土地"
                         }, {
                             xtype: "label",
                             cls: "",
                             id: "freeLandLabel",
-                            text: "Free land: 0"
+                            text: "空闲土地: 0"
                         }, {
                             xtype: "label",
                             cls: "",
-                            text: "Price: 100 honor"
+                            text: "价格: 100 荣誉"
                         }, {
                             xtype: "container",
                             layout: {
@@ -62315,7 +62315,7 @@ Ext.define("Ext.layout.container.border.Region", {
                                 xtype: "button",
                                 cls: "landButton",
                                 action: "buyLand",
-                                text: "Buy"
+                                text: "购买"
                             }, {
                                 xtype: "button",
                                 cls: "landButton",
@@ -62325,7 +62325,7 @@ Ext.define("Ext.layout.container.border.Region", {
                                 xtype: "button",
                                 cls: "landButton",
                                 action: "buyMaxLand",
-                                text: "Max"
+                                text: "最大"
                             }]
                         }]
                     }]
@@ -62348,15 +62348,15 @@ Ext.define("Ext.layout.container.border.Region", {
                         items: [{
                             xtype: "label",
                             cls: "landTitleLabel",
-                            text: "Builder"
+                            text: "建筑工"
                         }, {
                             xtype: "label",
                             id: "employedBuildersLabel",
-                            text: "Employed: 0"
+                            text: "就业: 0"
                         }, {
                             xtype: "label",
                             id: "buildersPriceLabel",
-                            text: "Price: 100 honor"
+                            text: "价格: 100 荣誉"
                         }, {
                             xtype: "container",
                             layout: {
@@ -62366,7 +62366,7 @@ Ext.define("Ext.layout.container.border.Region", {
                                 xtype: "button",
                                 cls: "landButton",
                                 action: "buyBuilder",
-                                text: "Buy"
+                                text: "购买"
                             }, {
                                 xtype: "button",
                                 cls: "landButton",
@@ -62376,7 +62376,7 @@ Ext.define("Ext.layout.container.border.Region", {
                                 xtype: "button",
                                 cls: "landButton",
                                 action: "buyMaxBuilder",
-                                text: "Max"
+                                text: "最大"
                             }]
                         }]
                     }]
@@ -62388,7 +62388,7 @@ Ext.define("Ext.layout.container.border.Region", {
                     store: "Buildings",
                     itemSelector: "div.buildingContainer",
                     singleSelect: true,
-                    tpl: new Ext.XTemplate('<tpl for=".">', '<div class="buildingContainer">', '<div class="buildingLeft">', '<img src="{Picture}", class="buildingPicture">', "</div>", '<div class="buildingRight">', '<p class="nameRecruit">{NameBuilding}</p>', "<p>Price: {Price:this.formatMoney} land</p>", "<p>Duration: {Duration:this.secondstotime}</p>", '<tpl if="Level == 0">', '<button type="button", class="recruitButton", id="upgradeButton">Buy</button>', "<tpl else>", '<button type="button", class="recruitButton", id="upgradeButton">Upgrade</button>', '<button type="button", class="recruitButton", id="enterButton">Enter</button>', "</tpl>", "</div>", "</div>", "</tpl>", {
+                    tpl: new Ext.XTemplate('<tpl for=".">', '<div class="buildingContainer">', '<div class="buildingLeft">', '<img src="{Picture}", class="buildingPicture">', "</div>", '<div class="buildingRight">', '<p class="nameRecruit">{NameBuilding}</p>', "<p>价格: {Price:this.formatMoney} 土地</p>", "<p>Duration: {Duration:this.secondstotime}</p>", '<tpl if="Level == 0">', '<button type="button", class="recruitButton", id="upgradeButton">购买</button>', "<tpl else>", '<button type="button", class="recruitButton", id="upgradeButton">升级</button>', '<button type="button", class="recruitButton", id="enterButton">进入</button>', "</tpl>", "</div>", "</div>", "</tpl>", {
                         formatMoney: function (e) {
                             var o = e;
                             var m = 0;
@@ -62406,7 +62406,7 @@ Ext.define("Ext.layout.container.border.Region", {
                                 b.setSeconds(c);
                                 var d = b.toTimeString().substr(0, 8)
                             } else {
-                                var d = "requires builders"
+                                var d = "需要建设者"
                             }
                             return d
                         }
@@ -62429,11 +62429,11 @@ Ext.define("Ext.layout.container.border.Region", {
                     },
                     items: [{
                         xtype: "label",
-                        text: "Head Quarters",
+                        text: "总部",
                         cls: "buildingTitleLarge"
                     }, {
                         xtype: "label",
-                        text: "Level: 1",
+                        text: "等级: 1",
                         id: "Head Quarters Level",
                         cls: "buildingLevelLarge"
                     }, {
@@ -62442,20 +62442,20 @@ Ext.define("Ext.layout.container.border.Region", {
                         src: "resources/images/building_headquarter.png"
                     }, {
                         xtype: "label",
-                        text: "This is the center of your organisation.",
+                        text: "这是你的组织的中心。",
                         cls: "buildingInfoLarge"
                     }, {
                         xtype: "label",
-                        text: "No other building can surpass the level of your head quarters.",
+                        text: "没有其他建筑可以超过你的宿舍的水平。",
                         cls: "buildingInfo2Large"
                     }, {
                         xtype: "label",
-                        text: "Bonus: 1 experience per second",
+                        text: "奖励：每秒获得1经验",
                         id: "Head Quarters Bonus",
                         cls: "buildingBonusLarge"
                     }, {
                         xtype: "label",
-                        text: "(Requires level 30)",
+                        text: "(需要等级 30)",
                         cls: "buildingInfo2Large"
                     }]
                 }, {
@@ -62485,7 +62485,7 @@ Ext.define("Ext.layout.container.border.Region", {
                         cls: "buildingInfoLarge"
                     }, {
                         xtype: "label",
-                        text: "Each building level will increase your selling price.",
+                        text: "每个建筑等级都会增加你的售价。",
                         cls: "buildingInfo2Large"
                     }, {
                         xtype: "label",
@@ -62522,7 +62522,7 @@ Ext.define("Ext.layout.container.border.Region", {
         Ext.apply(a, {
             items: [{
                 xtype: "label",
-                text: "Under construction"
+                text: "正在建设中"
             }]
         });
         a.callParent()
@@ -62544,7 +62544,7 @@ Ext.define("Ext.layout.container.border.Region", {
             items: [{
                 xtype: "label",
                 cls: "dayTitleLabel",
-                text: "Version 0.3.1 - 24/07/2014"
+                text: "版本号 0.3.1 - 24/07/2014"
             }, {
                 xtype: "label",
                 cls: "dayLabel",
@@ -62560,7 +62560,7 @@ Ext.define("Ext.layout.container.border.Region", {
             }, {
                 xtype: "label",
                 cls: "dayTitleLabel",
-                text: "Version 0.3.0 - 19/07/2014"
+                text: "版本号 0.3.0 - 19/07/2014"
             }, {
                 xtype: "label",
                 cls: "dayLabel",
@@ -62568,7 +62568,7 @@ Ext.define("Ext.layout.container.border.Region", {
             }, {
                 xtype: "label",
                 cls: "dayTitleLabel",
-                text: "Version 0.2.0 - 06/07/2014"
+                text: "版本号 0.2.0 - 06/07/2014"
             }, {
                 xtype: "label",
                 cls: "dayLabel",
@@ -62576,7 +62576,7 @@ Ext.define("Ext.layout.container.border.Region", {
             }, {
                 xtype: "label",
                 cls: "dayTitleLabel",
-                text: "Version 0.1.6 - 10/06/2014"
+                text: "版本号 0.1.6 - 10/06/2014"
             }, {
                 xtype: "label",
                 cls: "dayLabel",
@@ -62584,7 +62584,7 @@ Ext.define("Ext.layout.container.border.Region", {
             }, {
                 xtype: "label",
                 cls: "dayTitleLabel",
-                text: "Version 0.1.5 - 07/06/2014"
+                text: "版本号 0.1.5 - 07/06/2014"
             }, {
                 xtype: "label",
                 cls: "dayLabel",
@@ -62592,7 +62592,7 @@ Ext.define("Ext.layout.container.border.Region", {
             }, {
                 xtype: "label",
                 cls: "dayTitleLabel",
-                text: "Version 0.1.4 - 03/06/2014"
+                text: "版本号 0.1.4 - 03/06/2014"
             }, {
                 xtype: "label",
                 cls: "dayLabel",
@@ -62600,15 +62600,15 @@ Ext.define("Ext.layout.container.border.Region", {
             }, {
                 xtype: "label",
                 cls: "dayTitleLabel",
-                text: "Version 0.1.3 - 02/06/2014"
+                text: "版本号 0.1.3 - 02/06/2014"
             }, {
                 xtype: "label",
                 cls: "dayLabel",
-                html: " - Reputation bonusses now work multiplicative </br> - You can now increase your base mission success rate with reputation points </br> - Added a gun collection (these weapons will have a use in a later update)"
+                html: " - 声誉奖金现在工作倍增 </br> - 你现在可以用声望点提高你的基本任务成功率 </br> - 增加了枪支收集（这些武器将在稍后的更新中使用）"
             }, {
                 xtype: "label",
                 cls: "dayTitleLabel",
-                text: "Version 0.1.2 - 01/06/2014"
+                text: "版本号 0.1.2 - 01/06/2014"
             }, {
                 xtype: "label",
                 cls: "dayLabel",
@@ -62616,7 +62616,7 @@ Ext.define("Ext.layout.container.border.Region", {
             }, {
                 xtype: "label",
                 cls: "dayTitleLabel",
-                text: "Version 0.1.1 - 27/05/2014 - 29/05/2014"
+                text: "版本号 0.1.1 - 27/05/2014 - 29/05/2014"
             }, {
                 xtype: "label",
                 cls: "dayLabel",
@@ -62624,7 +62624,7 @@ Ext.define("Ext.layout.container.border.Region", {
             }, {
                 xtype: "label",
                 cls: "dayTitleLabel",
-                text: "Version 0.1.0 - 24/05/2014"
+                text: "版本号 0.1.0 - 24/05/2014"
             }, {
                 xtype: "label",
                 cls: "dayLabel",
@@ -62704,7 +62704,7 @@ Ext.define("Ext.layout.container.border.Region", {
                     fieldLabel: "",
                     defaultType: "checkboxfield",
                     items: [{
-                        boxLabel: "Use guns (every fight costs 0 bullets)",
+                        boxLabel: "使用枪（每场战斗花费0子弹）",
                         inputValue: "1",
                         id: "useGunsCheckbox",
                         cls: "useGunsCheckbox"
@@ -62717,7 +62717,7 @@ Ext.define("Ext.layout.container.border.Region", {
                     id: "autoAttackCheckboxContainer",
                     cls: "autoAttackCheckboxContainer",
                     items: [{
-                        boxLabel: "Auto attack (fight duration x5)",
+                        boxLabel: "自动攻击（战斗持续时间x5）",
                         inputValue: "1",
                         id: "autoAttackCheckbox",
                         cls: "autoAttackCheckbox"
@@ -62878,7 +62878,7 @@ Ext.application({
                             xtype: "view.StatisticsContainer"
                         }]
                     }, {
-                        title: "升级",
+                        title: "更新日志",
                         items: [{
                             height: 3000,
                             xtype: "view.UpdatesContainer"
