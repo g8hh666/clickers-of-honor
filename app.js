@@ -32815,7 +32815,7 @@ Ext.define("Ext.layout.container.border.Region", {
 }, ["widget.button"], [["queryable", Ext.Queryable]], [Ext.button, "Button", Ext, "Button"], 0));
 (Ext.cmd.derive("Ext.layout.container.boxOverflow.Menu", Ext.layout.container.boxOverflow.None, {
     alternateClassName: "Ext.layout.boxOverflow.Menu",
-    noItemsMenuText: '<div class="' + Ext.baseCSSPrefix + 'toolbar-no-items">(None)</div>',
+    noItemsMenuText: '<div class="' + Ext.baseCSSPrefix + 'toolbar-no-items">(无)</div>',
     constructor: function (b) {
         var a = this;
         a.callParent(arguments);
@@ -55265,7 +55265,7 @@ Ext.define("Ext.layout.container.border.Region", {
             AM.MySharedData.money -= AM.MySharedData.priceFactory;
             AM.MySharedData.priceFactory *= 12;
             AM.MySharedData.levelFactory += 1;
-            c.setText("Upgrade factory: $" + g.formatMoney(AM.MySharedData.priceFactory, 0));
+            c.setText("升级工厂: $" + g.formatMoney(AM.MySharedData.priceFactory, 0));
             var h = Ext.getCmp("factoryImage");
             h.setSrc("resources/images/BulletFactory" + AM.MySharedData.levelFactory + ".png");
             if (AM.MySharedData.levelFactory > 1) {
@@ -55274,15 +55274,15 @@ Ext.define("Ext.layout.container.border.Region", {
             var e = Ext.getCmp("collectBulletsButton");
             e.show();
             var b = Ext.getCmp("bulletsLabel");
-            b.setText("Bullets: " + AM.MySharedData.collectBullets + " / " + AM.MySharedData.maxCollectBullets);
+            b.setText("子弹: " + AM.MySharedData.collectBullets + " / " + AM.MySharedData.maxCollectBullets);
             var d = Ext.getCmp("bulletsSpeedLabel");
-            d.setText("Per minute: " + g.formatMoney(AM.MySharedData.bulletsPerMinute, 2));
+            d.setText("每分钟: " + g.formatMoney(AM.MySharedData.bulletsPerMinute, 2));
             var i = Ext.getCmp("bulletFactoryOverview");
             i.show();
             var a = Ext.getCmp("CounterLabel");
             a.show();
             if (AM.MySharedData.levelFactory == 7) {
-                c.setText("Max upgrade")
+                c.setText("最大升级")
             }
         }
     },
@@ -55292,7 +55292,7 @@ Ext.define("Ext.layout.container.border.Region", {
         AM.MySharedData.totalBulletsCollected += AM.MySharedData.collectBullets;
         AM.MySharedData.totalBulletsCollectedThisReset += AM.MySharedData.collectBullets;
         var c = Ext.getCmp("totalBulletsCollectedLabel");
-        c.setText("Bullets collected: " + i.formatMoney(AM.MySharedData.totalBulletsCollected, 0) + " (This reset: " + i.formatMoney(AM.MySharedData.totalBulletsCollectedThisReset, 0) + ") ");
+        c.setText("子弹收集: " + i.formatMoney(AM.MySharedData.totalBulletsCollected, 0) + " (This reset: " + i.formatMoney(AM.MySharedData.totalBulletsCollectedThisReset, 0) + ") ");
         var b = Ext.getCmp("generalAchievementsPanel");
         var h = Ext.getCmp("GeneralAchievementsOverview");
         var g = h.getStore();
@@ -55314,12 +55314,12 @@ Ext.define("Ext.layout.container.border.Region", {
             }
         });
         h.refresh();
-        b.setTitle("General achievements " + earnedAchievements + "/" + totalAchievements + "  (" + earnedPoints + "/" + totalPoints + " points)");
+        b.setTitle("总成绩 " + earnedAchievements + "/" + totalAchievements + "  (" + earnedPoints + "/" + totalPoints + " points)");
         AM.MySharedData.collectBullets = 0;
         var a = Ext.getCmp("totalBulletsLabel");
-        a.setText("Bullets: " + i.formatMoney(AM.MySharedData.totalBullets, 0));
+        a.setText("子弹: " + i.formatMoney(AM.MySharedData.totalBullets, 0));
         var d = Ext.getCmp("bulletsLabel");
-        d.setText("Bullets: " + AM.MySharedData.collectBullets + " / " + AM.MySharedData.maxCollectBullets);
+        d.setText("子弹: " + AM.MySharedData.collectBullets + " / " + AM.MySharedData.maxCollectBullets);
         if (AM.MySharedData.remainingBulletSeconds == 60) {
             Ext.TaskManager.start(AM.MySharedData.countBullets)
         }
@@ -55403,10 +55403,10 @@ Ext.define("Ext.layout.container.border.Region", {
         var a = Ext.getCmp("activateLawyerButton");
         if (AM.MySharedData.laywerActiveBool) {
             AM.MySharedData.laywerActiveBool = false;
-            a.setText("Activate lawyer")
+            a.setText("激活律师")
         } else {
             AM.MySharedData.laywerActiveBool = true;
-            a.setText("Deactivate lawyer")
+            a.setText("关闭律师")
         }
         var d = Ext.getCmp("jailOverview");
         d.refresh()
@@ -55428,7 +55428,7 @@ Ext.define("Ext.layout.container.border.Region", {
                 AM.MySharedData.totalRecruitsBustedOut++;
                 AM.MySharedData.totalRecruitsBustedOutThisReset++;
                 var r = Ext.getCmp("totalRecruitsBustedOutLabel");
-                r.setText("Recruits busted out: " + p.formatMoney(AM.MySharedData.totalRecruitsBustedOut, 0) + " (This reset: " + p.formatMoney(AM.MySharedData.totalRecruitsBustedOutThisReset, 0) + ") ");
+                r.setText("新兵出局: " + p.formatMoney(AM.MySharedData.totalRecruitsBustedOut, 0) + " (This reset: " + p.formatMoney(AM.MySharedData.totalRecruitsBustedOutThisReset, 0) + ") ");
                 if (AM.MySharedData.totalRecruitsBustedOut > 5) {
                     var c = Ext.getCmp("lawyerTitleLabel");
                     c.show();
@@ -55459,7 +55459,7 @@ Ext.define("Ext.layout.container.border.Region", {
         }
         AM.MySharedData.moneyPerSec = a;
         var c = Ext.getCmp("secondLabel");
-        c.setText("Per second: $" + d.formatMoney(AM.MySharedData.moneyPerSec, 2))
+        c.setText("每秒: $" + d.formatMoney(AM.MySharedData.moneyPerSec, 2))
     },
     formatMoney: function (h, b) {
         var a = h;
@@ -55834,7 +55834,7 @@ Ext.define("Ext.layout.container.border.Region", {
                     }
                     if (AM.MySharedData.levelFactory > 0) {
                         var aJ = Ext.getCmp("bulletsLabel");
-                        aJ.setText("Bullets: " + AM.MySharedData.collectBullets + " / " + AM.MySharedData.maxCollectBullets)
+                        aJ.setText("子弹: " + AM.MySharedData.collectBullets + " / " + AM.MySharedData.maxCollectBullets)
                     }
                 }
                 var i = Ext.getCmp("CounterLabel");
@@ -55846,21 +55846,21 @@ Ext.define("Ext.layout.container.border.Region", {
         var aa = Ext.getCmp("bulletFactoryOverview");
         if (AM.MySharedData.levelFactory > 0) {
             var F = Ext.getCmp("buyFactoryButton");
-            F.setText("Upgrade factory: $" + aq.formatMoney(AM.MySharedData.priceFactory, 0));
+            F.setText("升级工厂: $" + aq.formatMoney(AM.MySharedData.priceFactory, 0));
             var T = Ext.getCmp("factoryImage");
             T.setSrc("resources/images/BulletFactory" + AM.MySharedData.levelFactory + ".png");
             var K = Ext.getCmp("collectBulletsButton");
             K.show();
             var aB = Ext.getCmp("bulletsLabel");
-            aB.setText("Bullets: " + AM.MySharedData.collectBullets + " / " + AM.MySharedData.maxCollectBullets);
+            aB.setText("子弹: " + AM.MySharedData.collectBullets + " / " + AM.MySharedData.maxCollectBullets);
             var Q = Ext.getCmp("bulletsSpeedLabel");
-            Q.setText("Per minute: " + aq.formatMoney(AM.MySharedData.bulletsPerMinute, 2));
+            Q.setText("每分钟: " + aq.formatMoney(AM.MySharedData.bulletsPerMinute, 2));
             var aD = Ext.getCmp("CounterLabel");
             aD.show();
             var aa = Ext.getCmp("bulletFactoryOverview");
             aa.show();
             var O = Ext.getCmp("totalBulletsLabel");
-            O.setText("Bullets: " + aq.formatMoney(AM.MySharedData.totalBullets, 0));
+            O.setText("子弹: " + aq.formatMoney(AM.MySharedData.totalBullets, 0));
             var b = aa.getStore();
             if (localStorage.getItem("saveWorker")) {
                 b.loadData(JSON.parse(localStorage.getItem("saveWorker")), false)
@@ -55895,8 +55895,8 @@ Ext.define("Ext.layout.container.border.Region", {
         if (localStorage.getItem("saveRivalGang")) {
             ao.loadData(JSON.parse(localStorage.getItem("saveRivalGang")), false)
         }
-        r.setText("Per second: $" + aq.formatMoney(AM.MySharedData.moneyPerSec, 2));
-        ab.setText("Level: " + AM.MySharedData.currentLevel);
+        r.setText("每秒: $" + aq.formatMoney(AM.MySharedData.moneyPerSec, 2));
+        ab.setText("等级: " + AM.MySharedData.currentLevel);
         if (AM.MySharedData.levelExp == 0) {
             for (var P = 1; P <= AM.MySharedData.currentLevel; P++) {
                 AM.MySharedData.levelExp += P * P * 2 + 10
@@ -55907,7 +55907,7 @@ Ext.define("Ext.layout.container.border.Region", {
         n.updateProgress(aj);
         var ac = aq.calcMoneyPerClick();
         var am = Ext.getCmp("moneyPerClickLabel");
-        am.setText("($" + aq.formatMoney(ac, 0) + " per click)");
+        am.setText("($" + aq.formatMoney(ac, 0) + " 每次点击)");
         var W = 50;
         var Z = "Student";
         if (AM.MySharedData.levelLaywer == 2) {
@@ -55939,12 +55939,12 @@ Ext.define("Ext.layout.container.border.Region", {
         ag.show();
         aC.show();
         if (AM.MySharedData.laywerActiveBool) {
-            aC.setText("Deactivate lawyer")
+            aC.setText("停用律师")
         } else {
-            aC.setText("Activate lawyer")
+            aC.setText("启用律师")
         }
         var e = Ext.getCmp("totalMoneyEarnedLabel");
-        e.setText("Money earned with recruits: $" + aq.formatMoney(AM.MySharedData.totalMoneyEarned, 0) + " (This reset: $" + aq.formatMoney(AM.MySharedData.totalMoneyEarnedThisReset, 0) + ") ");
+        e.setText("用新兵赚的钱: $" + aq.formatMoney(AM.MySharedData.totalMoneyEarned, 0) + " (这个重置: $" + aq.formatMoney(AM.MySharedData.totalMoneyEarnedThisReset, 0) + ") ");
         var h = Ext.getCmp("totalMoneyMadeWithMissionsLabel");
         h.setText("Money made with missions: $" + aq.formatMoney(AM.MySharedData.totalMoneyMadeWithMissions, 0) + " (This reset: $" + aq.formatMoney(AM.MySharedData.totalMoneyMadeWithMissionsThisReset, 0) + ") ");
         var M = Ext.getCmp("totalMoneyPickedUpLabel");
@@ -56136,7 +56136,7 @@ Ext.define("Ext.layout.container.border.Region", {
                     aN.setText("Game saved!");
                     AM.MySharedData.saveCounter = 30
                 } else {
-                    aN.setText("Next save in: " + AM.MySharedData.saveCounter + " seconds")
+                    aN.setText("距离下一次自动保存还有: " + AM.MySharedData.saveCounter + " 秒")
                 }
                 if (AM.MySharedData.countLaywer <= 1) {
                     aq.reduceJailTime()
@@ -57414,16 +57414,16 @@ Ext.define("Ext.layout.container.border.Region", {
         var g = Ext.getCmp("clickLabel");
         g.setText("$" + h.formatMoney(Math.floor(AM.MySharedData.money * 1) / 1), 0);
         var b = Ext.getCmp("secondLabel");
-        b.setText("Per second: $" + h.formatMoney(AM.MySharedData.moneyPerSec, 2));
+        b.setText("每秒: $" + h.formatMoney(AM.MySharedData.moneyPerSec, 2));
         var j = Ext.getCmp("currentLevelLabel");
-        j.setText("Level: " + AM.MySharedData.currentLevel);
+        j.setText("等级: " + AM.MySharedData.currentLevel);
         var i = Ext.getCmp("currentLevelExpLabel");
         i.setText(AM.MySharedData.currentLevelExp + " / " + a);
         var d = AM.MySharedData.currentLevelExp / a;
         var e = Ext.getCmp("levelBar");
         e.updateProgress(d);
         var c = Ext.getCmp("totalBulletsLabel");
-        c.setText("Bullets: " + h.formatMoney(AM.MySharedData.totalBullets, 0))
+        c.setText("子弹: " + h.formatMoney(AM.MySharedData.totalBullets, 0))
     },
     upgradeClick: function (l, b, v, i, u, a) {
         var y = this;
@@ -61656,7 +61656,7 @@ Ext.define("Ext.layout.container.border.Region", {
                     store: "Recruits",
                     itemSelector: "div.recruit",
                     singleSelect: true,
-                    tpl: new Ext.XTemplate('<tpl for=".">', '<tpl if="Active == true">', '<div class="recruit">', '<div class="recruitLeft">', '<img src="{Picture}", class="recruitPicture">', "</div>", '<div class="recruitRight">', '<p class="nameRecruit">{NameRecruit}</p>', "<p>Recruited: {Amount:this.formatMoney}</p>", "<p>Price: ${Price:this.formatMoney}</p>", "<p>Income: ${Income:this.formatMoneyDec}/s</p>", '<button type="button", class="recruitButton", id="hireButton">Recruit</button>', "</div>", "</div>", "</tpl>", "</tpl>", {
+                    tpl: new Ext.XTemplate('<tpl for=".">', '<tpl if="Active == true">', '<div class="recruit">', '<div class="recruitLeft">', '<img src="{Picture}", class="recruitPicture">', "</div>", '<div class="recruitRight">', '<p class="nameRecruit">{NameRecruit}</p>', "<p>应征者: {Amount:this.formatMoney}</p>", "<p>价格: ${Price:this.formatMoney}</p>", "<p>收益: ${Income:this.formatMoneyDec}/s</p>", '<button type="button", class="recruitButton", id="hireButton">招募</button>', "</div>", "</div>", "</tpl>", "</tpl>", {
                         formatMoney: function (e) {
                             var o = e;
                             var m = 0;
@@ -62824,7 +62824,7 @@ Ext.application({
                             xtype: "view.MissionContainer"
                         }]
                     }, {
-                        title: "Recruit",
+                        title: "招募",
                         hidden: true,
                         id: "recruitTab",
                         items: [{
