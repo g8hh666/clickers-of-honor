@@ -60790,7 +60790,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 9,
         Class: "missionSpeed",
         UpgradeValue: 3,
-        DescriptionUpgrade: "'Steal car' mission's duration -33%"
+        DescriptionUpgrade: "'Steal car' 任务的时间 -33%"
     }, {
         NameUpgrade: "Sell drugs on the street I",
         Price: 200000,
@@ -60800,7 +60800,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 12,
         Class: "missionSpeed",
         UpgradeValue: 3,
-        DescriptionUpgrade: "'Sell drugs on the street' mission's duration -33%"
+        DescriptionUpgrade: "“在街头贩毒”任务的时间 -33%"
     }, {
         NameUpgrade: "Extortion I",
         Price: 650000,
@@ -60810,7 +60810,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 15,
         Class: "missionSpeed",
         UpgradeValue: 3,
-        DescriptionUpgrade: "'Extortion' mission's duration -33%"
+        DescriptionUpgrade: "“勒索”任务的时间-33％"
     }, {
         NameUpgrade: "Get info from corrupt cop I",
         Price: 1250000,
@@ -61070,7 +61070,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 16,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Caporegimes会赚更多的钱"
+        DescriptionUpgrade: "兵团司令会赚更多的钱"
     }, {
         NameUpgrade: "Caporegime II",
         Price: 10000000,
@@ -61080,7 +61080,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 24,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Caporegimes会赚更多的钱"
+        DescriptionUpgrade: "兵团司令会赚更多的钱"
     }, {
         NameUpgrade: "Caporegime III",
         Price: 250000000,
@@ -61090,7 +61090,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 29,
         Class: "recruit",
         UpgradeValue: 2,
-        DescriptionUpgrade: "Caporegimes会赚更多的钱"
+        DescriptionUpgrade: "兵团司令会赚更多的钱"
     }, {
         NameUpgrade: "StreetBoss I",
         Price: 6000000,
@@ -61619,7 +61619,7 @@ Ext.define("Ext.layout.container.border.Region", {
                     store: "Missions",
                     itemSelector: "div.mission",
                     singleSelect: true,
-                    tpl: new Ext.XTemplate('<tpl for=".">', '<tpl if="Active == true">', '<div data-qtip="这个任务有一个 {Chance}% 成功率! <br> 做更多的任务，使您的成功率上升." class="mission">', '<div class="missionLeft">', '<tpl if="RemainingSeconds &gt; 0">', '<img src="{PictureBusy}", class="missionPicture">', "<tpl else>", '<img src="{Picture}", class="missionPicture">', "</tpl>", "</div>", '<div class="missionConditions">', '<tpl if="RemainingSeconds &gt; 0">', '<p class="nameMissionBusy">{NameMission} ({Completed})</p>', '<div class="missionConditionGainsBusy">&nbsp;&nbsp;成功率: {Chance}%</div>', '<div class="missionConditionGainsBusy">&nbsp;&nbsp;奖励: {Experience} Experience</div>', "<tpl else>", '<p class="nameMission">{NameMission} ({Completed})</p>', '<div class="missionConditionGains">&nbsp;&nbsp;成功率: {Chance}%</div>', '<div class="missionConditionGains">&nbsp;&nbsp;奖励: {Experience} Experience</div>', "</tpl>", '<tpl if="Thug &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Thug').data.Amount] &gt;= Thug\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;Thugs: {Thug}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;打手: {Thug}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Hooker &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Hooker').data.Amount] &gt;= Hooker\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;妓女: {Hooker}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;妓女: {Hooker}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Thief &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Thief').data.Amount] &gt;= Thief\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;盗贼: {Thief}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;盗贼: {Thief}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Associate &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Associate').data.Amount] &gt;= Associate\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;协会: {Associate}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;协会: {Associate}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Soldier &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Soldier').data.Amount] &gt;= Soldier\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;士兵: {Soldier}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;士兵: {Soldier}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Caporegime &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Caporegime').data.Amount] &gt;=Caporegime\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;Caporegimes: {Caporegime}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;Caporegimes: {Caporegime}</div></ br>', "</tpl>", "</tpl>", '<tpl if="StreetBoss &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'StreetBoss').data.Amount] &gt;= StreetBoss\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;街头老大: {StreetBoss}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;街头老大: {StreetBoss}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Consigliere &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Consigliere').data.Amount] &gt;= Consigliere\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;军师: {Consigliere}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;军师: {Consigliere}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Underboss &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Underboss').data.Amount] &gt;= Underboss\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;幕后老板: {Underboss}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;幕后老板: {Underboss}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Bullets &gt; 0">', '<tpl if="[AM.MySharedData.totalBullets] &gt;= Bullets">', '<div class="missionConditionPassed"> &nbsp;&nbsp;子弹: {Bullets}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;子弹: {Bullets:this.formatMoney}</div></ br>', "</tpl>", "</tpl>", "<tpl if=\"NameMission == 'Pick up change'\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;不占用任务插槽</div> </ br>', "</tpl>", "</div>", "</div>", "</tpl>", "</tpl>", {
+                    tpl: new Ext.XTemplate('<tpl for=".">', '<tpl if="Active == true">', '<div data-qtip="这个任务有一个 {Chance}% 成功率! <br> 做更多的任务，使您的成功率上升." class="mission">', '<div class="missionLeft">', '<tpl if="RemainingSeconds &gt; 0">', '<img src="{PictureBusy}", class="missionPicture">', "<tpl else>", '<img src="{Picture}", class="missionPicture">', "</tpl>", "</div>", '<div class="missionConditions">', '<tpl if="RemainingSeconds &gt; 0">', '<p class="nameMissionBusy">{NameMission} ({Completed})</p>', '<div class="missionConditionGainsBusy">&nbsp;&nbsp;成功率: {Chance}%</div>', '<div class="missionConditionGainsBusy">&nbsp;&nbsp;奖励: {Experience} 经验</div>', "<tpl else>", '<p class="nameMission">{NameMission} ({Completed})</p>', '<div class="missionConditionGains">&nbsp;&nbsp;成功率: {Chance}%</div>', '<div class="missionConditionGains">&nbsp;&nbsp;奖励: {Experience} 经验</div>', "</tpl>", '<tpl if="Thug &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Thug').data.Amount] &gt;= Thug\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;打手: {Thug}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;打手: {Thug}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Hooker &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Hooker').data.Amount] &gt;= Hooker\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;妓女: {Hooker}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;妓女: {Hooker}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Thief &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Thief').data.Amount] &gt;= Thief\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;盗贼: {Thief}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;盗贼: {Thief}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Associate &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Associate').data.Amount] &gt;= Associate\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;协会: {Associate}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;协会: {Associate}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Soldier &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Soldier').data.Amount] &gt;= Soldier\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;士兵: {Soldier}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;士兵: {Soldier}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Caporegime &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Caporegime').data.Amount] &gt;=Caporegime\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;兵团司令: {Caporegime}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;兵团司令: {Caporegime}</div></ br>', "</tpl>", "</tpl>", '<tpl if="StreetBoss &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'StreetBoss').data.Amount] &gt;= StreetBoss\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;街头老大: {StreetBoss}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;街头老大: {StreetBoss}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Consigliere &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Consigliere').data.Amount] &gt;= Consigliere\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;军师: {Consigliere}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;军师: {Consigliere}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Underboss &gt; 0">', "<tpl if=\"[Ext.getCmp('recruitOverview').getStore().findRecord('NameRecruit', 'Underboss').data.Amount] &gt;= Underboss\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;幕后老板: {Underboss}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;幕后老板: {Underboss}</div></ br>', "</tpl>", "</tpl>", '<tpl if="Bullets &gt; 0">', '<tpl if="[AM.MySharedData.totalBullets] &gt;= Bullets">', '<div class="missionConditionPassed"> &nbsp;&nbsp;子弹: {Bullets}</div> </ br>', "<tpl else>", '<div class="missionConditionFailed"> &nbsp;&nbsp;子弹: {Bullets:this.formatMoney}</div></ br>', "</tpl>", "</tpl>", "<tpl if=\"NameMission == 'Pick up change'\">", '<div class="missionConditionPassed"> &nbsp;&nbsp;不占用任务插槽</div> </ br>', "</tpl>", "</div>", "</div>", "</tpl>", "</tpl>", {
                         formatMoney: function (e) {
                             var o = e;
                             var m = 0;
