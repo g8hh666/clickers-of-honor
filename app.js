@@ -55292,7 +55292,7 @@ Ext.define("Ext.layout.container.border.Region", {
         AM.MySharedData.totalBulletsCollected += AM.MySharedData.collectBullets;
         AM.MySharedData.totalBulletsCollectedThisReset += AM.MySharedData.collectBullets;
         var c = Ext.getCmp("totalBulletsCollectedLabel");
-        c.setText("子弹收集: " + i.formatMoney(AM.MySharedData.totalBulletsCollected, 0) + " (这个重置: " + i.formatMoney(AM.MySharedData.totalBulletsCollectedThisReset, 0) + ") ");
+        c.setText("子弹收集: " + i.formatMoney(AM.MySharedData.totalBulletsCollected, 0) + " (本次游戏: " + i.formatMoney(AM.MySharedData.totalBulletsCollectedThisReset, 0) + ") ");
         var b = Ext.getCmp("generalAchievementsPanel");
         var h = Ext.getCmp("GeneralAchievementsOverview");
         var g = h.getStore();
@@ -55428,7 +55428,7 @@ Ext.define("Ext.layout.container.border.Region", {
                 AM.MySharedData.totalRecruitsBustedOut++;
                 AM.MySharedData.totalRecruitsBustedOutThisReset++;
                 var r = Ext.getCmp("totalRecruitsBustedOutLabel");
-                r.setText("新兵出局: " + p.formatMoney(AM.MySharedData.totalRecruitsBustedOut, 0) + " (这个重置: " + p.formatMoney(AM.MySharedData.totalRecruitsBustedOutThisReset, 0) + ") ");
+                r.setText("新兵出局: " + p.formatMoney(AM.MySharedData.totalRecruitsBustedOut, 0) + " (本次游戏: " + p.formatMoney(AM.MySharedData.totalRecruitsBustedOutThisReset, 0) + ") ");
                 if (AM.MySharedData.totalRecruitsBustedOut > 5) {
                     var c = Ext.getCmp("lawyerTitleLabel");
                     c.show();
@@ -55944,21 +55944,21 @@ Ext.define("Ext.layout.container.border.Region", {
             aC.setText("启用律师")
         }
         var e = Ext.getCmp("totalMoneyEarnedLabel");
-        e.setText("用新兵赚的钱: $" + aq.formatMoney(AM.MySharedData.totalMoneyEarned, 0) + " (这个重置: $" + aq.formatMoney(AM.MySharedData.totalMoneyEarnedThisReset, 0) + ") ");
+        e.setText("用新兵赚的钱: $" + aq.formatMoney(AM.MySharedData.totalMoneyEarned, 0) + " (本次游戏: $" + aq.formatMoney(AM.MySharedData.totalMoneyEarnedThisReset, 0) + ") ");
         var h = Ext.getCmp("totalMoneyMadeWithMissionsLabel");
-        h.setText("做任务获得的钱: $" + aq.formatMoney(AM.MySharedData.totalMoneyMadeWithMissions, 0) + " (这个重置: $" + aq.formatMoney(AM.MySharedData.totalMoneyMadeWithMissionsThisReset, 0) + ") ");
+        h.setText("做任务获得的钱: $" + aq.formatMoney(AM.MySharedData.totalMoneyMadeWithMissions, 0) + " (本次游戏: $" + aq.formatMoney(AM.MySharedData.totalMoneyMadeWithMissionsThisReset, 0) + ") ");
         var M = Ext.getCmp("totalMoneyPickedUpLabel");
-        M.setText("钱拾起: $" + aq.formatMoney(AM.MySharedData.totalMoneyPickedUp, 0) + " (这个重置: $" + aq.formatMoney(AM.MySharedData.totalMoneyPickedUpThisReset, 0) + ") ");
+        M.setText("钱拾起: $" + aq.formatMoney(AM.MySharedData.totalMoneyPickedUp, 0) + " (本次游戏: $" + aq.formatMoney(AM.MySharedData.totalMoneyPickedUpThisReset, 0) + ") ");
         var B = Ext.getCmp("totalRecruitsBustedOutLabel");
-        B.setText("新兵出局: " + aq.formatMoney(AM.MySharedData.totalRecruitsBustedOut, 0) + " (这个重置: " + aq.formatMoney(AM.MySharedData.totalRecruitsBustedOutThisReset, 0) + ") ");
+        B.setText("新兵出局: " + aq.formatMoney(AM.MySharedData.totalRecruitsBustedOut, 0) + " (本次游戏: " + aq.formatMoney(AM.MySharedData.totalRecruitsBustedOutThisReset, 0) + ") ");
         var p = Ext.getCmp("totalRecruitsReleasedLabel");
-        p.setText("新兵释放: " + aq.formatMoney(AM.MySharedData.totalRecruitsReleased, 0) + " (这个重置: " + aq.formatMoney(AM.MySharedData.totalRecruitsReleasedThisReset, 0) + ") ");
+        p.setText("新兵释放: " + aq.formatMoney(AM.MySharedData.totalRecruitsReleased, 0) + " (本次游戏: " + aq.formatMoney(AM.MySharedData.totalRecruitsReleasedThisReset, 0) + ") ");
         var U = Ext.getCmp("totalMissionsSucceededLabel");
-        U.setText("任务成功: " + aq.formatMoney(AM.MySharedData.totalMissionsSucceeded, 0) + " (这个重置: " + aq.formatMoney(AM.MySharedData.totalMissionsSucceededThisReset, 0) + ") ");
+        U.setText("任务成功: " + aq.formatMoney(AM.MySharedData.totalMissionsSucceeded, 0) + " (本次游戏: " + aq.formatMoney(AM.MySharedData.totalMissionsSucceededThisReset, 0) + ") ");
         var w = Ext.getCmp("totalBulletsCollectedLabel");
-        w.setText("子弹收集: " + aq.formatMoney(AM.MySharedData.totalBulletsCollected, 0) + " (这个重置: " + aq.formatMoney(AM.MySharedData.totalBulletsCollectedThisReset, 0) + ") ");
+        w.setText("子弹收集: " + aq.formatMoney(AM.MySharedData.totalBulletsCollected, 0) + " (本次游戏: " + aq.formatMoney(AM.MySharedData.totalBulletsCollectedThisReset, 0) + ") ");
         var D = Ext.getCmp("totalHonorEarnedLabel");
-        D.setText("声誉获得: " + aq.formatMoney(AM.MySharedData.totalHonorEarned, 0) + " (这个重置: " + aq.formatMoney(AM.MySharedData.totalHonorEarnedThisReset, 0) + ") ");
+        D.setText("声誉获得: " + aq.formatMoney(AM.MySharedData.totalHonorEarned, 0) + " (本次游戏: " + aq.formatMoney(AM.MySharedData.totalHonorEarnedThisReset, 0) + ") ");
         var av = Ext.getCmp("currentReputationLabel");
         av.setText("目前的声誉: " + aq.formatMoney(AM.MySharedData.currentReputation, 1));
         var G = Ext.getCmp("moneyPerSecondsIncreaseButton");
@@ -56162,7 +56162,7 @@ Ext.define("Ext.layout.container.border.Region", {
                 var aP = Ext.getCmp("tabPanel");
                 if (aP.activeTab.title == "Statistics") {
                     var aK = Ext.getCmp("totalMoneyEarnedLabel");
-                    aK.setText("用新兵赚的钱: $" + aq.formatMoney(AM.MySharedData.totalMoneyEarned, 0) + " (这个重置: $" + aq.formatMoney(AM.MySharedData.totalMoneyEarnedThisReset, 0) + ") ")
+                    aK.setText("用新兵赚的钱: $" + aq.formatMoney(AM.MySharedData.totalMoneyEarned, 0) + " (本次游戏: $" + aq.formatMoney(AM.MySharedData.totalMoneyEarnedThisReset, 0) + ") ")
                 }
                 AM.MySharedData.saveCounter--;
                 var aO = Ext.getCmp("NextFightLabel");
@@ -56246,7 +56246,7 @@ Ext.define("Ext.layout.container.border.Region", {
                         AM.MySharedData.totalRecruitsReleased++;
                         AM.MySharedData.totalRecruitsReleasedThisReset++;
                         var i = Ext.getCmp("totalRecruitsReleasedLabel");
-                        i.setText("新兵释放: " + b.formatMoney(AM.MySharedData.totalRecruitsReleased, 0) + " (这个重置: " + b.formatMoney(AM.MySharedData.totalRecruitsReleasedThisReset, 0) + ") ")
+                        i.setText("新兵释放: " + b.formatMoney(AM.MySharedData.totalRecruitsReleased, 0) + " (本次游戏: " + b.formatMoney(AM.MySharedData.totalRecruitsReleasedThisReset, 0) + ") ")
                     }
                     e.sort("Income", "ASC");
                     var k = Ext.getCmp("jailOverview");
@@ -56404,7 +56404,7 @@ Ext.define("Ext.layout.container.border.Region", {
             var r = Ext.getCmp("totalHonorLabel");
             r.setText("荣誉: " + x.formatMoney(AM.MySharedData.totalHonor, 0));
             var s = Ext.getCmp("totalHonorEarnedLabel");
-            s.setText("获得荣誉: " + x.formatMoney(AM.MySharedData.totalHonorEarned, 0) + " (这个重置: " + x.formatMoney(AM.MySharedData.totalHonorEarnedThisReset, 0) + ") ");
+            s.setText("获得荣誉: " + x.formatMoney(AM.MySharedData.totalHonorEarned, 0) + " (本次游戏: " + x.formatMoney(AM.MySharedData.totalHonorEarnedThisReset, 0) + ") ");
             g.data.ShowPower = true;
             var v = Ext.getCmp("rivalGangOverview");
             rowIndex = v.getStore().indexOf(g);
@@ -56710,21 +56710,21 @@ Ext.define("Ext.layout.container.border.Region", {
             G.setText("激活律师")
         }
         var d = Ext.getCmp("totalMoneyEarnedLabel");
-        d.setText("用新兵赚的钱: " + r.formatMoney(AM.MySharedData.totalMoneyEarned, 0) + " (这个重置: " + r.formatMoney(AM.MySharedData.totalMoneyEarnedThisReset, 0) + ") ");
+        d.setText("用新兵赚的钱: " + r.formatMoney(AM.MySharedData.totalMoneyEarned, 0) + " (本次游戏: " + r.formatMoney(AM.MySharedData.totalMoneyEarnedThisReset, 0) + ") ");
         var L = Ext.getCmp("totalMoneyMadeWithMissionsLabel");
-        L.setText("任务赚的钱: $" + r.formatMoney(AM.MySharedData.totalMoneyMadeWithMissions, 0) + " (这个重置: $" + r.formatMoney(AM.MySharedData.totalMoneyMadeWithMissionsThisReset, 0) + ") ");
+        L.setText("任务赚的钱: $" + r.formatMoney(AM.MySharedData.totalMoneyMadeWithMissions, 0) + " (本次游戏: $" + r.formatMoney(AM.MySharedData.totalMoneyMadeWithMissionsThisReset, 0) + ") ");
         var P = Ext.getCmp("totalMoneyPickedUpLabel");
-        P.setText("捡到的钱: $" + r.formatMoney(AM.MySharedData.totalMoneyPickedUp, 0) + " (这个重置: $" + r.formatMoney(AM.MySharedData.totalMoneyPickedUpThisReset, 0) + ") ");
+        P.setText("捡到的钱: $" + r.formatMoney(AM.MySharedData.totalMoneyPickedUp, 0) + " (本次游戏: $" + r.formatMoney(AM.MySharedData.totalMoneyPickedUpThisReset, 0) + ") ");
         var k = Ext.getCmp("totalRecruitsBustedOutLabel");
-        k.setText("新兵出局: " + AM.MySharedData.totalRecruitsBustedOut + " (这个重置: " + r.formatMoney(AM.MySharedData.totalRecruitsBustedOutThisReset, 0) + ") ");
+        k.setText("新兵出局: " + AM.MySharedData.totalRecruitsBustedOut + " (本次游戏: " + r.formatMoney(AM.MySharedData.totalRecruitsBustedOutThisReset, 0) + ") ");
         var n = Ext.getCmp("totalRecruitsReleasedLabel");
-        n.setText("新兵释放: " + r.formatMoney(AM.MySharedData.totalRecruitsReleased, 0) + " (这个重置: " + r.formatMoney(AM.MySharedData.totalRecruitsReleasedThisReset, 0) + ") ");
+        n.setText("新兵释放: " + r.formatMoney(AM.MySharedData.totalRecruitsReleased, 0) + " (本次游戏: " + r.formatMoney(AM.MySharedData.totalRecruitsReleasedThisReset, 0) + ") ");
         var I = Ext.getCmp("totalMissionsSucceededLabel");
-        I.setText("任务成功: " + r.formatMoney(AM.MySharedData.totalMissionsSucceeded, 0) + " (这个重置: " + r.formatMoney(AM.MySharedData.totalMissionsSucceededThisReset, 0) + ") ");
+        I.setText("任务成功: " + r.formatMoney(AM.MySharedData.totalMissionsSucceeded, 0) + " (本次游戏: " + r.formatMoney(AM.MySharedData.totalMissionsSucceededThisReset, 0) + ") ");
         var D = Ext.getCmp("totalBulletsCollectedLabel");
-        D.setText("子弹收集: " + r.formatMoney(AM.MySharedData.totalBulletsCollected, 0) + " (这个重置: " + r.formatMoney(AM.MySharedData.totalBulletsCollectedThisReset, 0) + ") ");
+        D.setText("子弹收集: " + r.formatMoney(AM.MySharedData.totalBulletsCollected, 0) + " (本次游戏: " + r.formatMoney(AM.MySharedData.totalBulletsCollectedThisReset, 0) + ") ");
         var z = Ext.getCmp("totalHonorEarnedLabel");
-        z.setText("赚取荣誉: " + r.formatMoney(AM.MySharedData.totalHonorEarned, 0) + " (这个重置: " + r.formatMoney(AM.MySharedData.totalHonorEarnedThisReset, 0) + ") ");
+        z.setText("赚取荣誉: " + r.formatMoney(AM.MySharedData.totalHonorEarned, 0) + " (本次游戏: " + r.formatMoney(AM.MySharedData.totalHonorEarnedThisReset, 0) + ") ");
         var B = r.calcMoneyPerClick();
         var u = Ext.getCmp("moneyPerClickLabel");
         u.setText("($" + r.formatMoney(B, 0) + " 每次点击)");
@@ -56783,7 +56783,7 @@ Ext.define("Ext.layout.container.border.Region", {
         var t = Ext.getCmp("currentReputationLabel");
         t.setText("目前的声誉: " + w.formatMoney(AM.MySharedData.currentReputation, 1));
         var u = Ext.getCmp("moneyPerSecondsIncreaseButton");
-        u.setText("+2% $ps: " + w.formatMoney((AM.MySharedData.moneyPerSecondPoints + 1) * 5, 0) + " 声誉");
+        u.setText("+2% $ps " + w.formatMoney((AM.MySharedData.moneyPerSecondPoints + 1) * 5, 0) + " 声誉");
         var n = Ext.getCmp("moneyPerSecondsIncreaseLabel");
         n.setText(" 总 $ps 增加: " + w.formatMoney(AM.MySharedData.moneyPerSecondPoints * 2, 0) + "%");
         var k = Ext.getCmp("experiencePerSecondsIncreaseButton");
@@ -57273,7 +57273,7 @@ Ext.define("Ext.layout.container.border.Region", {
             AM.MySharedData.totalMissionsSucceeded++;
             AM.MySharedData.totalMissionsSucceededThisReset++;
             var y = Ext.getCmp("totalMissionsSucceededLabel");
-            y.setText("任务成功: " + k.formatMoney(AM.MySharedData.totalMissionsSucceeded, 0) + " (这个重置: " + k.formatMoney(AM.MySharedData.totalMissionsSucceededThisReset, 0) + ") ");
+            y.setText("任务成功: " + k.formatMoney(AM.MySharedData.totalMissionsSucceeded, 0) + " (本次游戏: " + k.formatMoney(AM.MySharedData.totalMissionsSucceededThisReset, 0) + ") ");
             var K = Ext.getCmp("generalAchievementsPanel");
             var q = Ext.getCmp("GeneralAchievementsOverview");
             var I = q.getStore();
@@ -57356,12 +57356,12 @@ Ext.define("Ext.layout.container.border.Region", {
             AM.MySharedData.totalMoneyMadeWithMissions += h;
             AM.MySharedData.totalMoneyMadeWithMissionsThisReset += h;
             var t = Ext.getCmp("totalMoneyMadeWithMissionsLabel");
-            t.setText("任务得到金钱: $" + x.formatMoney(AM.MySharedData.totalMoneyMadeWithMissions, 0) + " (这个重置: $" + x.formatMoney(AM.MySharedData.totalMoneyMadeWithMissionsThisReset, 0) + ") ");
+            t.setText("任务得到金钱: $" + x.formatMoney(AM.MySharedData.totalMoneyMadeWithMissions, 0) + " (本次游戏: $" + x.formatMoney(AM.MySharedData.totalMoneyMadeWithMissionsThisReset, 0) + ") ");
             if (c.data.NameMission == "Pick up change") {
                 AM.MySharedData.totalMoneyPickedUp += h;
                 AM.MySharedData.totalMoneyPickedUpThisReset += h;
                 var d = Ext.getCmp("totalMoneyPickedUpLabel");
-                d.setText("捡起钱: $" + x.formatMoney(AM.MySharedData.totalMoneyPickedUp, 0) + " (这个重置: $" + x.formatMoney(AM.MySharedData.totalMoneyPickedUpThisReset, 0) + ") ")
+                d.setText("捡起钱: $" + x.formatMoney(AM.MySharedData.totalMoneyPickedUp, 0) + " (本次游戏: $" + x.formatMoney(AM.MySharedData.totalMoneyPickedUpThisReset, 0) + ") ")
             }
             AM.MySharedData.money += h;
             var i = Ext.getCmp("clickLabel");
@@ -58499,7 +58499,7 @@ Ext.define("Ext.layout.container.border.Region", {
         PictureReward: "resources/images/reward10.png",
         PictureRewardUncompleted: "resources/images/reward10_uncompleted.png"
     }, {
-        NameAchievement: "Get info from corrupt cop I",
+        NameAchievement: "从腐败的警察获取信息 I",
         Class: "Missions",
         AchievementType: "Get info from corrupt cop",
         Amount: 1,
@@ -58511,7 +58511,7 @@ Ext.define("Ext.layout.container.border.Region", {
         PictureReward: "resources/images/reward1.png",
         PictureRewardUncompleted: "resources/images/reward1_uncompleted.png"
     }, {
-        NameAchievement: "Get info from corrupt cop II",
+        NameAchievement: "从腐败的警察获取信息 II",
         Class: "Missions",
         AchievementType: "Get info from corrupt cop",
         Amount: 25,
@@ -58523,7 +58523,7 @@ Ext.define("Ext.layout.container.border.Region", {
         PictureReward: "resources/images/reward3.png",
         PictureRewardUncompleted: "resources/images/reward3_uncompleted.png"
     }, {
-        NameAchievement: "Get info from corrupt cop III",
+        NameAchievement: "从腐败的警察获取信息 III",
         Class: "Missions",
         AchievementType: "Get info from corrupt cop",
         Amount: 100,
@@ -60812,7 +60812,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UpgradeValue: 3,
         DescriptionUpgrade: "“勒索”任务的时间-33％"
     }, {
-        NameUpgrade: "Get info from corrupt cop I",
+        NameUpgrade: "从腐败的警察获取信息 I",
         Price: 1250000,
         Picture: "resources/images/mission_getInformationFromCorruptCop.png",
         PictureUncompleted: "resources/images/mission_busy_getInformationFromCorruptCop.png",
@@ -60820,7 +60820,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 18,
         Class: "missionSpeed",
         UpgradeValue: 3,
-        DescriptionUpgrade: "'Get info from corrupt cop' mission's duration -33%"
+        DescriptionUpgrade: "'从腐败的警察获取信息' mission's duration -33%"
     }, {
         NameUpgrade: "Beat up member of rival gang I",
         Price: 4000000,
@@ -60830,7 +60830,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 21,
         Class: "missionSpeed",
         UpgradeValue: 3,
-        DescriptionUpgrade: "'Beat up member of rival gang' mission's duration -33%"
+        DescriptionUpgrade: "“打败对手帮派成员”任务的时长 -33%"
     }, {
         NameUpgrade: "Blackmail I",
         Price: 15000000,
@@ -60840,7 +60840,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 23,
         Class: "missionSpeed",
         UpgradeValue: 3,
-        DescriptionUpgrade: "'Blackmail' mission's duration -33%"
+        DescriptionUpgrade: "“敲诈”任务的时长 -33%"
     }, {
         NameUpgrade: "Burglary I",
         Price: 125000000,
@@ -60850,7 +60850,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 26,
         Class: "missionSpeed",
         UpgradeValue: 3,
-        DescriptionUpgrade: "'Burglary' mission's duration -33%"
+        DescriptionUpgrade: "“盗窃”任务的时长 -33%"
     }, {
         NameUpgrade: "Illegal gambling I",
         Price: 375000000,
@@ -60860,7 +60860,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 29,
         Class: "missionSpeed",
         UpgradeValue: 3,
-        DescriptionUpgrade: "'Illegal gambling' mission's duration -33%"
+        DescriptionUpgrade: "“非法赌博”任务的时长 -33%"
     }, {
         NameUpgrade: "Hijak truck I",
         Price: 1500000000,
@@ -60870,7 +60870,7 @@ Ext.define("Ext.layout.container.border.Region", {
         UnlockLevel: 32,
         Class: "missionSpeed",
         UpgradeValue: 3,
-        DescriptionUpgrade: "'Hijak truck' mission's duration -33%"
+        DescriptionUpgrade: "“劫持卡车”任务的时长 -33%"
     }, {
         NameUpgrade: "Laundering money I",
         Price: 9000000000,
@@ -61854,42 +61854,42 @@ Ext.define("Ext.layout.container.border.Region", {
                     xtype: "label",
                     id: "totalMoneyEarnedLabel",
                     cls: "totalMoneyEarnedLabel",
-                    text: "用新兵赚的钱: $0 (这个重置: $0)"
+                    text: "用新兵赚的钱: $0 (本次游戏: $0)"
                 }, {
                     xtype: "label",
                     id: "totalMoneyMadeWithMissionsLabel",
                     cls: "totalMoneyMadeWithMissionsLabel",
-                    text: "任务赚的钱: $0 (这个重置: $0)"
+                    text: "任务赚的钱: $0 (本次游戏: $0)"
                 }, {
                     xtype: "label",
                     id: "totalMoneyPickedUpLabel",
                     cls: "totalMoneyPickedUpLabel",
-                    text: "捡到的钱: $0 (这个重置: $0)"
+                    text: "捡到的钱: $0 (本次游戏: $0)"
                 }, {
                     xtype: "label",
                     id: "totalMissionsSucceededLabel",
                     cls: "totalMissionsSucceededLabel",
-                    text: "任务成功: 0 (这个重置: 0)"
+                    text: "任务成功: 0 (本次游戏: 0)"
                 }, {
                     xtype: "label",
                     id: "totalBulletsCollectedLabel",
                     cls: "totalBulletsCollectedLabel",
-                    text: "子弹收集: 0 (这个重置: 0)"
+                    text: "子弹收集: 0 (本次游戏: 0)"
                 }, {
                     xtype: "label",
                     id: "totalRecruitsBustedOutLabel",
                     cls: "totalRecruitsBustedOutLabel",
-                    text: "新兵出局: 0 (这个重置: 0)"
+                    text: "新兵出局: 0 (本次游戏: 0)"
                 }, {
                     xtype: "label",
                     id: "totalRecruitsReleasedLabel",
                     cls: "totalRecruitsReleasedLabel",
-                    text: "新兵释放: 0 (这个重置: 0)"
+                    text: "新兵释放: 0 (本次游戏: 0)"
                 }, {
                     xtype: "label",
                     id: "totalHonorEarnedLabel",
                     cls: "totalHonorEarnedLabel",
-                    text: "声誉获得: 0 (这个重置: 0)"
+                    text: "声誉获得: 0 (本次游戏: 0)"
                 }]
             }, {
                 xtype: "label",
