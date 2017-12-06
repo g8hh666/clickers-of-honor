@@ -62548,7 +62548,7 @@ Ext.define("Ext.layout.container.border.Region", {
             }, {
                 xtype: "label",
                 cls: "dayLabel",
-                html: " - Turf and war tabs don't disappear anymore when resetting (if you unlocked them in the first place) </br> - Selling cars now earns 250,000,000 per garage instead of 100,000,000</br> - Best recruits now get released first </br> - Added an option to show only your uncompleted achievements"
+                html: " - 草坪和战争标签不会消失了，当重置（如果你解锁他们在第一个地方） <br/> - 卖车现在赚取每车库250,000,000而不是100,000,000 <br/> - 最佳新兵现在得到释放第一 > - 添加了一个选项，只显示你未完成的成就"
             }, {
                 xtype: "label",
                 cls: "dayTitleLabel",
@@ -62556,7 +62556,7 @@ Ext.define("Ext.layout.container.border.Region", {
             }, {
                 xtype: "label",
                 cls: "dayLabel",
-                html: " - 增加了新的建筑：车库 </br> - 卖掉你的多余的汽车"
+                html: " - 增加了新的建筑：车库 <br> - 卖掉你的多余的汽车"
             }, {
                 xtype: "label",
                 cls: "dayTitleLabel",
@@ -62564,7 +62564,7 @@ Ext.define("Ext.layout.container.border.Region", {
             }, {
                 xtype: "label",
                 cls: "dayLabel",
-                html: " - Added turf! Expand your territory. </br> (unlocks after you won your first fight) </br> - Buy land </br> - Hire builders </br> - Added first building: Head Quarters </br> - (Building queue will be implemented in a future upgrade)"
+                html: " - 加了草皮！ 扩大你的领土。 （解锁之后你赢了第一次打架） <br>- 买土地 <br>- 租用建筑商 <br>- 增加第一栋建筑：总部宿舍 <br>- （建筑物排队将实施在 未来的升级）"
             }, {
                 xtype: "label",
                 cls: "dayTitleLabel",
@@ -62572,7 +62572,7 @@ Ext.define("Ext.layout.container.border.Region", {
             }, {
                 xtype: "label",
                 cls: "dayLabel",
-                html: " - Added the war zone where you can fight other families </br> (unlocks after you finish the mission 'Kill member of rival gang') </br> - Added 9 families you can fight </br> - Option to use guns </br> - Option to auto attack </br> - Fight reward: honor points (will be used later for.... buildings!) </br> - Fight Losses: 1% of current money </br> - Added 9 War achievements </br> - Added 6 General achievements"
+                html: " - 添加了战区，你可以打其他家庭（你完成任务后解锁'对手帮会杀死成员'） <br>- 增加9个家庭，你可以打 <br>- 选择使用枪<br>- 选择自动攻击 <br>- 战斗奖励：荣誉点数（以后会用于建筑物！） <br>- 战斗损失：现金的1％ <br>- 增加 9战争成就 <br>- 增加了6项一般成就"
             }, {
                 xtype: "label",
                 cls: "dayTitleLabel",
