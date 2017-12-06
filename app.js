@@ -61580,7 +61580,7 @@ Ext.define("Ext.layout.container.border.Region", {
                         store: "Recruits",
                         itemSelector: "div.recruit",
                         singleSelect: true,
-                        tpl: new Ext.XTemplate('<tpl for=".">', '<tpl if="AmountJailed &gt; 0">', '<div class="recruit">', '<div class="recruitLeft">', '<img src="{PictureJailed}", class="recruitPicture">', "</div>", '<div class="recruitRight">', '<p class="nameRecruit">{NameRecruit}</p>', "<p>在监狱里: {AmountJailed:this.formatMoney}</p>", "<p>酒吧力量: {[Math.round(100-(values.CurrentBusts/values.TotalBusts*100)/1)]}%</p>", "<p>天数声誉: {CurrentDays}</p>", "<tpl if=\"[AM.MySharedData.laywerActiveBool] == 'false'\">", '<button type="button", class="recruitButton", id="bustOutButton">出局</button>', "</tpl>", "</div>", "</div>", "</tpl>", "</tpl>", {
+                        tpl: new Ext.XTemplate('<tpl for=".">', '<tpl if="AmountJailed &gt; 0">', '<div class="recruit">', '<div class="recruitLeft">', '<img src="{PictureJailed}", class="recruitPicture">', "</div>", '<div class="recruitRight">', '<p class="nameRecruit">{NameRecruit}</p>', "<p>在监狱里: {AmountJailed:this.formatMoney}</p>", "<p>酒吧力量: {[Math.round(100-(values.CurrentBusts/values.TotalBusts*100)/1)]}%</p>", "<p>天数剩余: {CurrentDays}</p>", "<tpl if=\"[AM.MySharedData.laywerActiveBool] == 'false'\">", '<button type="button", class="recruitButton", id="bustOutButton">出局</button>', "</tpl>", "</div>", "</div>", "</tpl>", "</tpl>", {
                             formatMoney: function (e) {
                                 var o = e;
                                 var m = 0;
