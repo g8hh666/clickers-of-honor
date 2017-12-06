@@ -55384,15 +55384,15 @@ Ext.define("Ext.layout.container.border.Region", {
             c.hide();
             var g = Ext.getCmp("lawyerBar");
             g.updateProgress(0);
-            var a = "Student";
+            var a = "学生";
             if (AM.MySharedData.levelLaywer == 2) {
-                a = "Pro bono"
+                a = "无偿服务"
             }
             if (AM.MySharedData.levelLaywer == 3) {
-                a = "Crime specialist"
+                a = "犯罪专家"
             }
             if (AM.MySharedData.levelLaywer == 4) {
-                a = "Law firm CEO"
+                a = "律师事务所CEO"
             }
             var b = Ext.getCmp("lawyerNameLabel");
             b.setText(a)
@@ -55909,18 +55909,18 @@ Ext.define("Ext.layout.container.border.Region", {
         var am = Ext.getCmp("moneyPerClickLabel");
         am.setText("($" + aq.formatMoney(ac, 0) + " 每次点击)");
         var W = 50;
-        var Z = "Student";
+        var Z = "学生";
         if (AM.MySharedData.levelLaywer == 2) {
             W = 200;
-            Z = "Pro bono"
+            Z = "无偿服务"
         }
         if (AM.MySharedData.levelLaywer == 3) {
             W = 1000;
-            Z = "Crime specialist"
+            Z = "犯罪专家"
         }
         if (AM.MySharedData.levelLaywer == 4) {
             W = 10000;
-            Z = "Law firm CEO"
+            Z = "律师事务所CEO"
         }
         var j = Ext.getCmp("lawyerBar");
         j.updateProgress(AM.MySharedData.totalLaywerExperience / W);
@@ -61362,7 +61362,7 @@ Ext.define("Ext.layout.container.border.Region", {
                         itemSelector: "div.bulletFactoryWorker",
                         singleSelect: true,
                         hidden: true,
-                        tpl: new Ext.XTemplate('<tpl for=".">', '<div class="bulletFactoryWorker">', '<div class="bulletFactoryWorkerLeft">', '<img src="{Picture}", class="bulletFactoryWorkerPicture">', "</div>", '<div class="bulletFactoryWorkerRight">', '<p class="nameWorker">{NameWorker}</p>', "<p>就业: {Amount:this.formatMoney} / {MaxAmount:this.formatMoney}</p>", "<p>Price: ${Price:this.formatMoney}</p>", "<p>生产: {Bullets} 子弹</p>", '<button type="button", class="recruitButton", id="recruitButton">雇佣</button>', "</div>", "</div>", "</tpl>", {
+                        tpl: new Ext.XTemplate('<tpl for=".">', '<div class="bulletFactoryWorker">', '<div class="bulletFactoryWorkerLeft">', '<img src="{Picture}", class="bulletFactoryWorkerPicture">', "</div>", '<div class="bulletFactoryWorkerRight">', '<p class="nameWorker">{NameWorker}</p>', "<p>就业: {Amount:this.formatMoney} / {MaxAmount:this.formatMoney}</p>", "<p>价格: ${Price:this.formatMoney}</p>", "<p>生产: {Bullets} 子弹</p>", '<button type="button", class="recruitButton", id="recruitButton">雇佣</button>', "</div>", "</div>", "</tpl>", {
                             formatMoney: function (e) {
                                 var o = e;
                                 var m = 0;
